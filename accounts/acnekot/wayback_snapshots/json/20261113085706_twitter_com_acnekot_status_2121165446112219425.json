@@ -1,0 +1,389 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121165437455171584"
+      ]
+    },
+    "author_id": "1552213521253150720",
+    "conversation_id": "2121060192372883541",
+    "created_at": "2026-11-13T08:57:06.000Z",
+    "display_text_range": [
+      13,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T09:57:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121165446112219425"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1751290211345330176",
+          "start": 0,
+          "username": "AwP0rt0h1ty"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/76ZpuEbJWC",
+          "end": 40,
+          "expanded_url": "https://x.com/acnekot/status/2121165446112219425/photo/1",
+          "media_key": "3_2121165437455171584",
+          "start": 17,
+          "url": "https://t.co/76ZpuEbJWC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121165446112219425",
+    "in_reply_to_user_id": "1751290211345330176",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121165437455171584"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121163926347944263",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AwP0rt0h1ty 飞起来 https://t.co/76ZpuEbJWC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 510,
+        "media_key": "3_2121165437455171584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_kuhlaAAAPQlM.jpg",
+        "width": 512
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121165437455171584"
+          ]
+        },
+        "author_id": "1552213521253150720",
+        "conversation_id": "2121060192372883541",
+        "created_at": "2026-11-13T08:57:06.000Z",
+        "display_text_range": [
+          13,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T09:57:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121165446112219425"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1751290211345330176",
+              "start": 0,
+              "username": "AwP0rt0h1ty"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/76ZpuEbJWC",
+              "end": 40,
+              "expanded_url": "https://x.com/acnekot/status/2121165446112219425/photo/1",
+              "media_key": "3_2121165437455171584",
+              "start": 17,
+              "url": "https://t.co/76ZpuEbJWC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121165446112219425",
+        "in_reply_to_user_id": "1751290211345330176",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121165437455171584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121163926347944263",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AwP0rt0h1ty 飞起来 https://t.co/76ZpuEbJWC"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1751290211345330176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1188868859400343553",
+              "name": "Tencent"
+            }
+          },
+          {
+            "domain": {
+              "description": "A Video Game Publisher like 'Activision'",
+              "id": "78",
+              "name": "Video Game Publisher"
+            },
+            "entity": {
+              "id": "1188868859400343553",
+              "name": "Tencent"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Video Game Publisher",
+              "id": "1070028312276127746",
+              "name": "Game development"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1188868859400343553",
+              "name": "Tencent"
+            }
+          }
+        ],
+        "conversation_id": "2121060192372883541",
+        "created_at": "2026-11-13T08:51:04.000Z",
+        "display_text_range": [
+          9,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T09:51:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121163926347944263"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1552213521253150720",
+              "start": 0,
+              "username": "acnekot"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121163926347944263",
+        "in_reply_to_user_id": "1552213521253150720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121060192372883541",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@acnekot 最好能告诉我从哪里能买到*.tencent.com\n不然他老冯可惨了😋"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T08:46:05.000Z",
+        "description": "non-reflection",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "catsuki.cc",
+                "end": 23,
+                "expanded_url": "http://catsuki.cc",
+                "start": 0,
+                "url": "https://t.co/HEkBb94kyF"
+              }
+            ]
+          }
+        },
+        "id": "1552213521253150720",
+        "is_identity_verified": true,
+        "location": "acnekot.64",
+        "most_recent_tweet_id": "2121165446112219425",
+        "name": "好奇猫a",
+        "pinned_tweet_id": "2001124764614803926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552213521253150720/1780231074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101168404732493824/JIak13Xx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2715,
+          "following_count": 810,
+          "like_count": 104302,
+          "listed_count": 9,
+          "media_count": 4322,
+          "tweet_count": 18161
+        },
+        "url": "https://t.co/HEkBb94kyF",
+        "username": "acnekot",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-27T17:05:09.000Z",
+        "description": "Koishi 聊天机器人插件 Minecraft Fishtime开发者\n正在开发 校园内网协作应用 TASC\n技术栈：JavaScript/TypeScript  Python C# Vue\n偏好开源协议 MIT\n友跨  双",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "forum.zhonxu.com",
+                "end": 23,
+                "expanded_url": "http://forum.zhonxu.com",
+                "start": 0,
+                "url": "https://t.co/BN7FIWLbsU"
+              }
+            ]
+          }
+        },
+        "id": "1751290211345330176",
+        "is_identity_verified": false,
+        "location": "Shandong Province",
+        "most_recent_tweet_id": "2121163926347944263",
+        "name": "AwP0rt0h1ty",
+        "pinned_tweet_id": "1989981176040476672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1751290211345330176/1783987152",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076818751006330880/a5h9vXJu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 59,
+          "following_count": 364,
+          "like_count": 5980,
+          "listed_count": 0,
+          "media_count": 256,
+          "tweet_count": 2755
+        },
+        "url": "https://t.co/BN7FIWLbsU",
+        "username": "AwP0rt0h1ty",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552213521253150720",
+    "conversation_id": "2117647969973641451",
+    "created_at": "2026-11-04T01:28:04.000Z",
+    "display_text_range": [
+      0,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T02:28:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117790953088090575"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "只读解析小米 HyperOS 反诈组件数据库 fraud_detection_data.db，把涉诈行为记录还原成时间线（自研 SQLite 解析 + 恢复模式） - acnekot/frauddb",
+          "display_url": "github.com/acnekot/frauddb",
+          "end": 31,
+          "expanded_url": "https://github.com/acnekot/frauddb",
+          "images": [
+            {
+              "height": 600,
+              "url": "https://pbs.twimg.com/news_img/2117790873224368128/XdD-Ie_J?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2117790873224368128/XdD-Ie_J?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 8,
+          "status": 200,
+          "title": "GitHub - acnekot/frauddb: 只读解析小米 HyperOS 反诈组件数据库 fraud_detection_data.db，把涉诈行为记录还原成时间线（自研 SQLite 解析 + 恢复模式）",
+          "unwound_url": "https://github.com/acnekot/frauddb",
+          "url": "https://t.co/60mOUSPqzP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117790953088090575",
+    "in_reply_to_user_id": "1552213521253150720",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117647969973641451",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "做了个简易工具\nhttps://t.co/60mOUSPqzP"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2712,
+        "media_key": "3_2117647951443222528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWNll5EbYAAAG0N.jpg",
+        "width": 1220
+      },
+      {
+        "height": 2712,
+        "media_key": "3_2117647961882849280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWNlmf9bcAAB0WY.jpg",
+        "width": 1220
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552213521253150720",
+        "conversation_id": "2117647969973641451",
+        "created_at": "2026-11-04T01:28:04.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T02:28:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117790953088090575"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "只读解析小米 HyperOS 反诈组件数据库 fraud_detection_data.db，把涉诈行为记录还原成时间线（自研 SQLite 解析 + 恢复模式） - acnekot/frauddb",
+              "display_url": "github.com/acnekot/frauddb",
+              "end": 31,
+              "expanded_url": "https://github.com/acnekot/frauddb",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2117790873224368128/XdD-Ie_J?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2117790873224368128/XdD-Ie_J?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 8,
+              "status": 200,
+              "title": "GitHub - acnekot/frauddb: 只读解析小米 HyperOS 反诈组件数据库 fraud_detection_data.db，把涉诈行为记录还原成时间线（自研 SQLite 解析 + 恢复模式）",
+              "unwound_url": "https://github.com/acnekot/frauddb",
+              "url": "https://t.co/60mOUSPqzP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117790953088090575",
+        "in_reply_to_user_id": "1552213521253150720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117647969973641451",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "做了个简易工具\nhttps://t.co/60mOUSPqzP"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117647951443222528",
+            "3_2117647961882849280"
+          ]
+        },
+        "author_id": "1552213521253150720",
+        "conversation_id": "2117647969973641451",
+        "created_at": "2026-11-03T15:59:54.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T16:59:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117647969973641451"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gqDa4dHqfI",
+              "end": 29,
+              "expanded_url": "https://x.com/acnekot/status/2117647969973641451/photo/1",
+              "media_key": "3_2117647951443222528",
+              "start": 6,
+              "url": "https://t.co/gqDa4dHqfI"
+            },
+            {
+              "display_url": "pic.x.com/gqDa4dHqfI",
+              "end": 29,
+              "expanded_url": "https://x.com/acnekot/status/2117647969973641451/photo/1",
+              "media_key": "3_2117647961882849280",
+              "start": 6,
+              "url": "https://t.co/gqDa4dHqfI"
+            },
+            {
+              "display_url": "x.com/auspiceshirley…",
+              "end": 53,
+              "expanded_url": "https://twitter.com/auspiceshirley/status/2117592516166086725",
+              "start": 30,
+              "url": "https://t.co/pqkJoZBT8k"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117647969973641451",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117647951443222528"
+          },
+          {
+            "media_key": "3_2117647961882849280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 123,
+          "impression_count": 19994,
+          "like_count": 186,
+          "quote_count": 1,
+          "reply_count": 10,
+          "retweet_count": 15
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117592516166086725",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "是真的.. https://t.co/gqDa4dHqfI https://t.co/pqkJoZBT8k"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T08:46:05.000Z",
+        "description": "non-reflection",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "catsuki.cc",
+                "end": 23,
+                "expanded_url": "http://catsuki.cc",
+                "start": 0,
+                "url": "https://t.co/HEkBb94kyF"
+              }
+            ]
+          }
+        },
+        "id": "1552213521253150720",
+        "is_identity_verified": true,
+        "location": "acnekot.64",
+        "most_recent_tweet_id": "2117790953088090575",
+        "name": "好奇猫a",
+        "pinned_tweet_id": "2001124764614803926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552213521253150720/1780231074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101168404732493824/JIak13Xx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2658,
+          "following_count": 833,
+          "like_count": 102715,
+          "listed_count": 9,
+          "media_count": 4271,
+          "tweet_count": 17986
+        },
+        "url": "https://t.co/HEkBb94kyF",
+        "username": "acnekot",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,489 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552213521253150720",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1395474411180892160",
+          "name": "Google brand conversation"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1436053202835689485",
+          "name": "Events"
+        }
+      }
+    ],
+    "conversation_id": "2122886472068108425",
+    "created_at": "2026-11-18T02:55:50.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T03:55:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122886472068108425"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "756779273155858432",
+          "start": 3,
+          "username": "ScarletKc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122886472068108425",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 54
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122710790159601761",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ScarletKc: 我做了一个 Google Colab 的桌面应用：Colab Playground，今天发布 0.1.0 🎉\n\nGoogle AI 订阅里送的 Colab 配额，别放着浪费了。以前想用它跑个模型，要开网页、写 notebook，还怕忘了关机白白扣额…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 780,
+        "media_key": "3_2122710429793452032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXVh46jbAAAg0w_.jpg",
+        "width": 1180
+      },
+      {
+        "height": 780,
+        "media_key": "3_2122710455764631553",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXVh6bTbwAEBbyS.jpg",
+        "width": 1180
+      },
+      {
+        "height": 780,
+        "media_key": "3_2122710481752518656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXVh78HbcAA8hoM.jpg",
+        "width": 1180
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552213521253150720",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2122886472068108425",
+        "created_at": "2026-11-18T02:55:50.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T03:55:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122886472068108425"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "756779273155858432",
+              "start": 3,
+              "username": "ScarletKc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122886472068108425",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 54
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122710790159601761",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ScarletKc: 我做了一个 Google Colab 的桌面应用：Colab Playground，今天发布 0.1.0 🎉\n\nGoogle AI 订阅里送的 Colab 配额，别放着浪费了。以前想用它跑个模型，要开网页、写 notebook，还怕忘了关机白白扣额…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122710429793452032",
+            "3_2122710455764631553",
+            "3_2122710481752518656"
+          ]
+        },
+        "author_id": "756779273155858432",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2122710790159601761",
+        "created_at": "2026-11-17T15:17:45.000Z",
+        "display_text_range": [
+          0,
+          184
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T16:17:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122710790159601761"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gV1zhIqQbe",
+              "end": 208,
+              "expanded_url": "https://x.com/ScarletKc/status/2122710790159601761/photo/1",
+              "media_key": "3_2122710429793452032",
+              "start": 185,
+              "url": "https://t.co/gV1zhIqQbe"
+            },
+            {
+              "display_url": "pic.x.com/gV1zhIqQbe",
+              "end": 208,
+              "expanded_url": "https://x.com/ScarletKc/status/2122710790159601761/photo/2",
+              "media_key": "3_2122710455764631553",
+              "start": 185,
+              "url": "https://t.co/gV1zhIqQbe"
+            },
+            {
+              "display_url": "pic.x.com/gV1zhIqQbe",
+              "end": 208,
+              "expanded_url": "https://x.com/ScarletKc/status/2122710790159601761/photo/3",
+              "media_key": "3_2122710481752518656",
+              "start": 185,
+              "url": "https://t.co/gV1zhIqQbe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122710790159601761",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122710429793452032"
+          },
+          {
+            "media_key": "3_2122710455764631553"
+          },
+          {
+            "media_key": "3_2122710481752518656"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "github.com/scarletkc/cola…",
+                "end": 698,
+                "expanded_url": "https://github.com/scarletkc/colab-playground",
+                "start": 675,
+                "url": "https://t.co/mjyDmOgbWO"
+              }
+            ]
+          },
+          "text": "我做了一个 Google Colab 的桌面应用：Colab Playground，今天发布 0.1.0 🎉\n\nGoogle AI 订阅里送的 Colab 配额，别放着浪费了。以前想用它跑个模型，要开网页、写 notebook，还怕忘了关机白白扣额度。现在点几下就行，超方便，也很直观：\n\n⚡ 一键部署模型：填一个 Hugging Face 的 GGUF 仓库，自动在 Colab GPU 上用 llama.cpp 跑起来，直接给你 OpenAI 兼容 API 和网页聊天，还会按分到的显卡自动挑放得下的最佳量化版本\n🖥 硬件随便选：CPU、GPU、TPU、高内存，还能设最低显存（A100 会随机给 40 GB 或 80 GB，不够就自动退掉重试）\n💰 费用保护：定时自动停止和闲置停止，关掉应用也照样生效；另外还有花费上限和余额下限。余额、消耗速度、还能用多久，实时显示\n👥 多个 Google 账号：一起管理，随时切换，每个账号的余额都看得到\n🔌 端口转发：把运行时上的服务接到本机 127.0.0.1\n🧩 插件：部署模型只是自带的一个插件，也可以自己写\n🌏 简体中文、繁體中文、English，浅色 / 深色\n\nWindows、macOS（Apple silicon）、Linux 都有，下载即用，不用安装。它是官方 Colab CLI 的图形界面，第一次打开会引导你装好 CLI 并登录（Windows 上需要 WSL）。\n\n开源免费（MIT），用 Rust + GPUI 写的。希望大家能用它更方便地试试自己部署模型玩。\n\nGitHub：https://t.co/mjyDmOgbWO\n\n觉得有用的话，求一个 Star ⭐️，也欢迎提 issue 和建议！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 769,
+          "impression_count": 35844,
+          "like_count": 607,
+          "quote_count": 8,
+          "reply_count": 52,
+          "retweet_count": 54
+        },
+        "reply_settings": "everyone",
+        "text": "我做了一个 Google Colab 的桌面应用：Colab Playground，今天发布 0.1.0 🎉\n\nGoogle AI 订阅里送的 Colab 配额，别放着浪费了。以前想用它跑个模型，要开网页、写 notebook，还怕忘了关机白白扣额度。现在点几下就行，超方便，也很直观：\n\n⚡ 一键部署模型：填一个 Hugging Face 的 GGUF 仓库，自动在 https://t.co/gV1zhIqQbe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T08:46:05.000Z",
+        "description": "non-reflection",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "catsuki.cc",
+                "end": 23,
+                "expanded_url": "http://catsuki.cc",
+                "start": 0,
+                "url": "https://t.co/HEkBb94kyF"
+              }
+            ]
+          }
+        },
+        "id": "1552213521253150720",
+        "is_identity_verified": true,
+        "location": "acnekot.64",
+        "most_recent_tweet_id": "2122886472068108425",
+        "name": "好奇猫a",
+        "pinned_tweet_id": "2001124764614803926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552213521253150720/1780231074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101168404732493824/JIak13Xx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2721,
+          "following_count": 808,
+          "like_count": 105416,
+          "listed_count": 9,
+          "media_count": 4335,
+          "tweet_count": 18272
+        },
+        "url": "https://t.co/HEkBb94kyF",
+        "username": "acnekot",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-07-23T09:13:33.000Z",
+        "description": "Indie developer building games & open-source tools\nSharing model impressions and opinions on AI\nDevin Ambassador @cognition",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 123,
+                "start": 113,
+                "username": "cognition"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "scarletkc.com",
+                "end": 23,
+                "expanded_url": "https://scarletkc.com/",
+                "start": 0,
+                "url": "https://t.co/YTKXMPj9oL"
+              }
+            ]
+          }
+        },
+        "id": "756779273155858432",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2122776234509947207",
+        "name": "KC",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/756779273155858432/1546229475",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059328812463304704/BXaYGP9k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9397,
+          "following_count": 1023,
+          "like_count": 129790,
+          "listed_count": 46,
+          "media_count": 653,
+          "tweet_count": 19281
+        },
+        "url": "https://t.co/YTKXMPj9oL",
+        "username": "ScarletKc",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

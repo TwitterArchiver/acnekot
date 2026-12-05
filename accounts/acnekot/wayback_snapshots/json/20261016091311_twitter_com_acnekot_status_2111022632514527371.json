@@ -1,0 +1,419 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2111022619147620352"
+      ]
+    },
+    "author_id": "1552213521253150720",
+    "conversation_id": "2110989603033542946",
+    "created_at": "2026-10-16T09:13:11.000Z",
+    "display_text_range": [
+      13,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T10:13:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111022632514527371"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1894766711381090304",
+          "start": 0,
+          "username": "xinxianxing"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/9BRZRWWmrT",
+          "end": 43,
+          "expanded_url": "https://x.com/acnekot/status/2111022632514527371/photo/1",
+          "media_key": "16_2111022619147620352",
+          "start": 20,
+          "url": "https://t.co/9BRZRWWmrT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111022632514527371",
+    "in_reply_to_user_id": "1894766711381090304",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "16_2111022619147620352"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111000728512635360",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xinxianxing 也许永远不会 https://t.co/9BRZRWWmrT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 60,
+        "media_key": "16_2111022619147620352",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HUvb4y8b0AABnrr.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HUvb4y8b0AABnrr.mp4"
+          }
+        ],
+        "width": 58
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2111022619147620352"
+          ]
+        },
+        "author_id": "1552213521253150720",
+        "conversation_id": "2110989603033542946",
+        "created_at": "2026-10-16T09:13:11.000Z",
+        "display_text_range": [
+          13,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T10:13:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111022632514527371"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1894766711381090304",
+              "start": 0,
+              "username": "xinxianxing"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9BRZRWWmrT",
+              "end": 43,
+              "expanded_url": "https://x.com/acnekot/status/2111022632514527371/photo/1",
+              "media_key": "16_2111022619147620352",
+              "start": 20,
+              "url": "https://t.co/9BRZRWWmrT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111022632514527371",
+        "in_reply_to_user_id": "1894766711381090304",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2111022619147620352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111000728512635360",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xinxianxing 也许永远不会 https://t.co/9BRZRWWmrT"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1894766711381090304",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10040692468",
+              "name": "GitHub"
+            }
+          }
+        ],
+        "conversation_id": "2110989603033542946",
+        "created_at": "2026-10-16T07:46:08.000Z",
+        "display_text_range": [
+          9,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T08:46:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111000728512635360"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1552213521253150720",
+              "start": 0,
+              "username": "acnekot"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111000728512635360",
+        "in_reply_to_user_id": "1552213521253150720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110989603033542946",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@acnekot Grok 工作区好像是每次对话新开，上次跑的代码文件不会留到下一轮，跑完记得贴回对话或存 GitHub，不然关了就没了。你发现好感度大概攒几轮会放开远控？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T08:46:05.000Z",
+        "description": "non-reflection",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "catsuki.cc",
+                "end": 23,
+                "expanded_url": "http://catsuki.cc",
+                "start": 0,
+                "url": "https://t.co/HEkBb94kyF"
+              }
+            ]
+          }
+        },
+        "id": "1552213521253150720",
+        "is_identity_verified": true,
+        "location": "acnekot.64",
+        "most_recent_tweet_id": "2111022632514527371",
+        "name": "好奇猫a",
+        "pinned_tweet_id": "2001124764614803926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552213521253150720/1780231074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101168404732493824/JIak13Xx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2592,
+          "following_count": 825,
+          "like_count": 101011,
+          "listed_count": 9,
+          "media_count": 4231,
+          "tweet_count": 17822
+        },
+        "url": "https://t.co/HEkBb94kyF",
+        "username": "acnekot",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-26T15:09:44.000Z",
+        "description": "国内自由职业开发者｜实测 AI 编程工具、薅免费云服务器和 API 额度、没海外身份也能出海接单收美元｜踩过的坑都写在这",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "xinxianxing.com",
+                "end": 23,
+                "expanded_url": "http://xinxianxing.com",
+                "start": 0,
+                "url": "https://t.co/Q494W5DWBW"
+              }
+            ]
+          }
+        },
+        "id": "1894766711381090304",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111014693598883986",
+        "name": "信先行",
+        "pinned_tweet_id": "2110920092997582862",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1894766711381090304/1769909483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013994269280030720/uBoq69pr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1000,
+          "following_count": 1103,
+          "like_count": 560,
+          "listed_count": 1,
+          "media_count": 32,
+          "tweet_count": 486
+        },
+        "url": "https://t.co/Q494W5DWBW",
+        "username": "xinxianxing",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

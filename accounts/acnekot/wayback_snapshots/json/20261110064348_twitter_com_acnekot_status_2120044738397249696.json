@@ -1,0 +1,393 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552213521253150720",
+    "conversation_id": "2120027742720918010",
+    "created_at": "2026-11-10T06:43:48.000Z",
+    "display_text_range": [
+      10,
+      72
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T07:43:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120044738397249696"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1329449687062032385",
+          "start": 0,
+          "username": "Stv_Lynn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120044738397249696",
+    "in_reply_to_user_id": "1329449687062032385",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120027742720918010",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Stv_Lynn 我是24年注册的，我的防封就也只仅限于改台湾时区和用家宽节点了🥲支付方式月月换然后弹了kyc让我朋友帮忙认证了也没封我什么的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552213521253150720",
+        "conversation_id": "2120027742720918010",
+        "created_at": "2026-11-10T06:43:48.000Z",
+        "display_text_range": [
+          10,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T07:43:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120044738397249696"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1329449687062032385",
+              "start": 0,
+              "username": "Stv_Lynn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120044738397249696",
+        "in_reply_to_user_id": "1329449687062032385",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120027742720918010",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Stv_Lynn 我是24年注册的，我的防封就也只仅限于改台湾时区和用家宽节点了🥲支付方式月月换然后弹了kyc让我朋友帮忙认证了也没封我什么的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1329449687062032385",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "description": "Apple App Store",
+              "id": "10053298770",
+              "name": "Apple App Store"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "description": "Apple Macbook",
+              "id": "972168210182111232",
+              "name": "Apple Macbook"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1347257866864873473",
+              "name": "Apple Mac"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10046487168",
+              "name": "App Store"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          }
+        ],
+        "conversation_id": "2120027742720918010",
+        "created_at": "2026-11-10T05:36:16.000Z",
+        "display_text_range": [
+          0,
+          175
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T06:36:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120027742720918010"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120027742720918010",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我最近才意识到原来 claude 封号是大概率事件，我是属于一直没封号的少数人\n\n我的 claude 账号是 23 年开服那会注册的，后来一直有走美区 app store 续费 pro 订阅\n\n防封心得一点也没有，我在我的 macbook、mac mini、公司电脑、omarchy linux、以及服务器等设备都登录过，也接入过 pi 之类的第三方 agent\n\nip 也没注意过，机场和自建的混用，日本新加坡韩国都有换着用，有的时候在香港 ip 登上去报错也没啥事\n\n唯一的防封心得就是别一口气把额度全蹬完，别乱换支付方式，以及不要挑战一些底线问题（比如说破甲）\n\n封号风声紧之后，我使用频率最多的是 claude code 网页版和移动端，因为感觉用 cli 或者桌面端难免有什么上报"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 980,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我最近才意识到原来 claude 封号是大概率事件，我是属于一直没封号的少数人\n\n我的 claude 账号是 23 年开服那会注册的，后来一直有走美区 app store 续费 pro 订阅\n\n防封心得一点也没有，我在我的 macbook、mac mini、公司电脑、omarchy linux、以及服务器等设备都登录过，也接入过 pi 之类的第三方"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T08:46:05.000Z",
+        "description": "non-reflection",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "catsuki.cc",
+                "end": 23,
+                "expanded_url": "http://catsuki.cc",
+                "start": 0,
+                "url": "https://t.co/HEkBb94kyF"
+              }
+            ]
+          }
+        },
+        "id": "1552213521253150720",
+        "is_identity_verified": true,
+        "location": "acnekot.64",
+        "most_recent_tweet_id": "2120044738397249696",
+        "name": "好奇猫a",
+        "pinned_tweet_id": "2001124764614803926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552213521253150720/1780231074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101168404732493824/JIak13Xx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2709,
+          "following_count": 811,
+          "like_count": 103504,
+          "listed_count": 9,
+          "media_count": 4292,
+          "tweet_count": 18063
+        },
+        "url": "https://t.co/HEkBb94kyF",
+        "username": "acnekot",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-11-19T15:41:29.000Z",
+        "description": "大地收藏家 | 🐧 | DM welcome | EN/CH/JP\nBuilding @AstraFoundry https://t.co/wsF66zQHzZ \n\ncoffee chat with me⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 43,
+                "username": "AstraFoundry"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "astrafoundry.si",
+                "end": 80,
+                "expanded_url": "http://astrafoundry.si",
+                "start": 57,
+                "url": "https://t.co/wsF66zQHzZ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "stv.pm",
+                "end": 23,
+                "expanded_url": "https://stv.pm",
+                "start": 0,
+                "url": "https://t.co/KLEMmPFvOf"
+              }
+            ]
+          }
+        },
+        "id": "1329449687062032385",
+        "is_identity_verified": false,
+        "location": ".",
+        "most_recent_tweet_id": "2120033909409038352",
+        "name": "Steven Lynn",
+        "pinned_tweet_id": "2117664837216141482",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1329449687062032385/1791558006",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113342849056198656/nrpeQ0U9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10632,
+          "following_count": 1753,
+          "like_count": 49687,
+          "listed_count": 76,
+          "media_count": 1305,
+          "tweet_count": 9266
+        },
+        "url": "https://t.co/KLEMmPFvOf",
+        "username": "Stv_Lynn",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

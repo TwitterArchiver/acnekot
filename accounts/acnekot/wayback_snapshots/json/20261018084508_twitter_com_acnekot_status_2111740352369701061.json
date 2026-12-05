@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552213521253150720",
+    "conversation_id": "2111722514611360045",
+    "created_at": "2026-10-18T08:45:08.000Z",
+    "display_text_range": [
+      11,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T09:45:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111740352369701061"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "4872683112",
+          "start": 0,
+          "username": "neko_0xFF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111740352369701061",
+    "in_reply_to_user_id": "4872683112",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111737417908838816",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@neko_0xFF 神了，我也要接）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552213521253150720",
+        "conversation_id": "2111722514611360045",
+        "created_at": "2026-10-18T08:45:08.000Z",
+        "display_text_range": [
+          11,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T09:45:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111740352369701061"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "4872683112",
+              "start": 0,
+              "username": "neko_0xFF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111740352369701061",
+        "in_reply_to_user_id": "4872683112",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111737417908838816",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@neko_0xFF 神了，我也要接）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "4872683112",
+        "conversation_id": "2111722514611360045",
+        "created_at": "2026-10-18T08:33:29.000Z",
+        "display_text_range": [
+          9,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T09:33:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111737417908838816"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1552213521253150720",
+              "start": 0,
+              "username": "acnekot"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Welcome to the documentation for osu!api v2. You can use this API to get information on various circles and those who click them. Note that while we endeavour to keep this documentation up to date, consider it a work-in-progress and note that it will likely contain errors. Code examples are provided in the dark area to the right, you can use the tabs at the top of the page to switch between bash and javascript samples. Use the API for good. Don't overdo it. If in doubt, ask before serious long term use.",
+              "display_url": "osu.ppy.sh/docs/#introduc…",
+              "end": 49,
+              "expanded_url": "https://osu.ppy.sh/docs/#introduction",
+              "start": 26,
+              "status": 200,
+              "title": "osu!web Documentation",
+              "unwound_url": "https://osu.ppy.sh/docs/#introduction",
+              "url": "https://t.co/XtFyAwLFZD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111737417908838816",
+        "in_reply_to_user_id": "1552213521253150720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 17,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111722514611360045",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@acnekot 有相關的 OAuth 接入說明😂\nhttps://t.co/XtFyAwLFZD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T08:46:05.000Z",
+        "description": "non-reflection",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "catsuki.cc",
+                "end": 23,
+                "expanded_url": "http://catsuki.cc",
+                "start": 0,
+                "url": "https://t.co/HEkBb94kyF"
+              }
+            ]
+          }
+        },
+        "id": "1552213521253150720",
+        "is_identity_verified": true,
+        "location": "acnekot.64",
+        "most_recent_tweet_id": "2111740352369701061",
+        "name": "好奇猫a",
+        "pinned_tweet_id": "2001124764614803926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552213521253150720/1780231074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101168404732493824/JIak13Xx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2622,
+          "following_count": 828,
+          "like_count": 101162,
+          "listed_count": 9,
+          "media_count": 4237,
+          "tweet_count": 17840
+        },
+        "url": "https://t.co/HEkBb94kyF",
+        "username": "acnekot",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-02-07T08:39:16.000Z",
+        "description": "Taiwanese  | They(中性+友跨) |《社交+口語障礙 +學渣 +有時激動，且試著活下去》(unstable) | IN*J | Like : Linux(主力系統)+維護一些Windows 的機器,百合,JK,貓娘,携帶,IT,社會議題(弱勢優先)｜如有誤B請DM @neko_0x00",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 151,
+                "start": 141,
+                "username": "neko_0x00"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/neko0xff",
+                "end": 23,
+                "expanded_url": "https://github.com/neko0xff",
+                "start": 0,
+                "url": "https://t.co/V0Q09JcFZY"
+              }
+            ]
+          }
+        },
+        "id": "4872683112",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2111738252084600986",
+        "name": "Neko ◣ 0xFF",
+        "pinned_tweet_id": "2053463424131330153",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4872683112/1671261687",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066369706488193024/HS78lhVo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 775,
+          "following_count": 1100,
+          "like_count": 158175,
+          "listed_count": 10,
+          "media_count": 4969,
+          "tweet_count": 22235
+        },
+        "url": "https://t.co/V0Q09JcFZY",
+        "username": "neko_0xFF",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

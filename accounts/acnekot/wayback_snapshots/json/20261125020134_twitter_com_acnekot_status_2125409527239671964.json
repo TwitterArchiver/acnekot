@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552213521253150720",
+    "conversation_id": "2125407918464053519",
+    "created_at": "2026-11-25T02:01:34.000Z",
+    "display_text_range": [
+      11,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T03:01:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125409527239671964"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "756779273155858432",
+          "start": 0,
+          "username": "ScarletKc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125409527239671964",
+    "in_reply_to_user_id": "756779273155858432",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125407918464053519",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ScarletKc 期待qwen4的😋"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 536,
+        "media_key": "3_2125407725811273728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX73ENPaEAAByG9.jpg",
+        "width": 1143
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552213521253150720",
+        "conversation_id": "2125407918464053519",
+        "created_at": "2026-11-25T02:01:34.000Z",
+        "display_text_range": [
+          11,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T03:01:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125409527239671964"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "756779273155858432",
+              "start": 0,
+              "username": "ScarletKc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125409527239671964",
+        "in_reply_to_user_id": "756779273155858432",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125407918464053519",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ScarletKc 期待qwen4的😋"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125407725811273728"
+          ]
+        },
+        "author_id": "756779273155858432",
+        "conversation_id": "2125407918464053519",
+        "created_at": "2026-11-25T01:55:10.000Z",
+        "display_text_range": [
+          0,
+          168
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T02:55:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125407918464053519"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6UY5clPTDD",
+              "end": 192,
+              "expanded_url": "https://x.com/ScarletKc/status/2125407918464053519/photo/1",
+              "media_key": "3_2125407725811273728",
+              "start": 169,
+              "url": "https://t.co/6UY5clPTDD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125407918464053519",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125407725811273728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "ScarletKc-2.0 发布才十来天，各渠道加上第三方量化版本的总下载量已经超过 10 万了。\n\n刚才看了一下 Hugging Face，我自己上传的官方 GGUF 有 1.25 万次下载，Bartowski 做的第三方量化，单那一个仓库的下载量就已经到了 7 万多。社区里还有不少开发者陆续跟进了 NVFP4、EXL3 和 FP8 这些不同格式的量化版本，直到今天都还有人在持续更新。\n\n个人做的模型，能靠实际表现让这么多大佬和社区开发者自发做量化和分发，放眼开源社区也是相当拿得出手的成绩了。\n\n顺便说一下后续计划，下一代的基座已经确定选用 Qwen4-27B，等新模型做出来再放出来给大家用。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 122,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "ScarletKc-2.0 发布才十来天，各渠道加上第三方量化版本的总下载量已经超过 10 万了。\n\n刚才看了一下 Hugging Face，我自己上传的官方 GGUF 有 1.25 万次下载，Bartowski 做的第三方量化，单那一个仓库的下载量就已经到了 7 万多。社区里还有不少开发者陆续跟进了 NVFP4、EXL3 和 FP8 https://t.co/6UY5clPTDD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T08:46:05.000Z",
+        "description": "non-reflection",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "catsuki.cc",
+                "end": 23,
+                "expanded_url": "http://catsuki.cc",
+                "start": 0,
+                "url": "https://t.co/HEkBb94kyF"
+              }
+            ]
+          }
+        },
+        "id": "1552213521253150720",
+        "is_identity_verified": true,
+        "location": "acnekot.64",
+        "most_recent_tweet_id": "2125409527239671964",
+        "name": "好奇猫a",
+        "pinned_tweet_id": "2001124764614803926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552213521253150720/1780231074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101168404732493824/JIak13Xx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2710,
+          "following_count": 807,
+          "like_count": 106227,
+          "listed_count": 8,
+          "media_count": 4355,
+          "tweet_count": 18355
+        },
+        "url": "https://t.co/HEkBb94kyF",
+        "username": "acnekot",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-07-23T09:13:33.000Z",
+        "description": "Full-stack ML Engineer & Indie Builder.\nModel training, agent engineering, games & OSS.\nDevin Ambassador @cognition",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 115,
+                "start": 105,
+                "username": "cognition"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "scarletkc.com",
+                "end": 23,
+                "expanded_url": "https://scarletkc.com/",
+                "start": 0,
+                "url": "https://t.co/YTKXMPiBzd"
+              }
+            ]
+          }
+        },
+        "id": "756779273155858432",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2125409467944902958",
+        "name": "KC",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/756779273155858432/1546229475",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059328812463304704/BXaYGP9k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9999,
+          "following_count": 1053,
+          "like_count": 134342,
+          "listed_count": 47,
+          "media_count": 698,
+          "tweet_count": 20695
+        },
+        "url": "https://t.co/YTKXMPiBzd",
+        "username": "ScarletKc",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

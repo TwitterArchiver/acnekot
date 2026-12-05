@@ -1,0 +1,464 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124488746284503040"
+      ],
+      "media_source_tweet_id": [
+        "2124488781529292844"
+      ]
+    },
+    "author_id": "1552213521253150720",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1418273003423469570",
+          "name": "Pixiv Booth"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1418273003423469570",
+          "name": "Pixiv Booth"
+        }
+      }
+    ],
+    "conversation_id": "2124701608990949715",
+    "created_at": "2026-11-23T03:08:33.000Z",
+    "display_text_range": [
+      0,
+      97
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T04:08:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124701608990949715"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 73,
+          "start": 64,
+          "tag": "booth_pm"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1577742377564835840",
+          "start": 3,
+          "username": "weibaozi1236"
+        }
+      ],
+      "urls": [
+        {
+          "description": "MEME Motion 请讲手势动作文件放到Gesture中替换对应手势动画即可； Pose文件用于VRC摄影辅助。",
+          "display_url": "lmagician.booth.pm/items/9200731",
+          "end": 63,
+          "expanded_url": "https://lmagician.booth.pm/items/9200731",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2124488783894913024/U3cB0j8Q?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2124488783894913024/U3cB0j8Q?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 40,
+          "status": 200,
+          "title": "以下范上 手势动作 - GosickVRC - BOOTH",
+          "unwound_url": "https://lmagician.booth.pm/items/9200731",
+          "url": "https://t.co/XBSKosHQWJ"
+        },
+        {
+          "display_url": "pic.x.com/onbCf0jCKU",
+          "end": 97,
+          "expanded_url": "https://x.com/weibaozi1236/status/2124488781529292844/photo/1",
+          "media_key": "3_2124488746284503040",
+          "start": 74,
+          "url": "https://t.co/onbCf0jCKU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124701608990949715",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124488746284503040"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 25
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124488781529292844",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @weibaozi1236: 以下范上 手势动作 | GosickVRC https://t.co/XBSKosHQWJ #booth_pm https://t.co/onbCf0jCKU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3840,
+        "media_key": "3_2124488746284503040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuzQjuaUAAaTm3.jpg",
+        "width": 3840
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124488746284503040"
+          ],
+          "media_source_tweet_id": [
+            "2124488781529292844"
+          ]
+        },
+        "author_id": "1552213521253150720",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1418273003423469570",
+              "name": "Pixiv Booth"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1418273003423469570",
+              "name": "Pixiv Booth"
+            }
+          }
+        ],
+        "conversation_id": "2124701608990949715",
+        "created_at": "2026-11-23T03:08:33.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T04:08:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124701608990949715"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 73,
+              "start": 64,
+              "tag": "booth_pm"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1577742377564835840",
+              "start": 3,
+              "username": "weibaozi1236"
+            }
+          ],
+          "urls": [
+            {
+              "description": "MEME Motion 请讲手势动作文件放到Gesture中替换对应手势动画即可； Pose文件用于VRC摄影辅助。",
+              "display_url": "lmagician.booth.pm/items/9200731",
+              "end": 63,
+              "expanded_url": "https://lmagician.booth.pm/items/9200731",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2124488783894913024/U3cB0j8Q?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2124488783894913024/U3cB0j8Q?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 40,
+              "status": 200,
+              "title": "以下范上 手势动作 - GosickVRC - BOOTH",
+              "unwound_url": "https://lmagician.booth.pm/items/9200731",
+              "url": "https://t.co/XBSKosHQWJ"
+            },
+            {
+              "display_url": "pic.x.com/onbCf0jCKU",
+              "end": 97,
+              "expanded_url": "https://x.com/weibaozi1236/status/2124488781529292844/photo/1",
+              "media_key": "3_2124488746284503040",
+              "start": 74,
+              "url": "https://t.co/onbCf0jCKU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124701608990949715",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124488746284503040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 25
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124488781529292844",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @weibaozi1236: 以下范上 手势动作 | GosickVRC https://t.co/XBSKosHQWJ #booth_pm https://t.co/onbCf0jCKU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124488746284503040"
+          ]
+        },
+        "author_id": "1577742377564835840",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1418273003423469570",
+              "name": "Pixiv Booth"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1418273003423469570",
+              "name": "Pixiv Booth"
+            }
+          }
+        ],
+        "conversation_id": "2124488781529292844",
+        "created_at": "2026-11-22T13:02:51.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T14:02:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124488781529292844"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 55,
+              "start": 46,
+              "tag": "booth_pm"
+            }
+          ],
+          "urls": [
+            {
+              "description": "MEME Motion 请讲手势动作文件放到Gesture中替换对应手势动画即可； Pose文件用于VRC摄影辅助。",
+              "display_url": "lmagician.booth.pm/items/9200731",
+              "end": 45,
+              "expanded_url": "https://lmagician.booth.pm/items/9200731",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2124488783894913024/U3cB0j8Q?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2124488783894913024/U3cB0j8Q?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 22,
+              "status": 200,
+              "title": "以下范上 手势动作 - GosickVRC - BOOTH",
+              "unwound_url": "https://lmagician.booth.pm/items/9200731",
+              "url": "https://t.co/XBSKosHQWJ"
+            },
+            {
+              "display_url": "pic.x.com/onbCf0jCKU",
+              "end": 79,
+              "expanded_url": "https://x.com/weibaozi1236/status/2124488781529292844/photo/1",
+              "media_key": "3_2124488746284503040",
+              "start": 56,
+              "url": "https://t.co/onbCf0jCKU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124488781529292844",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124488746284503040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 54,
+          "impression_count": 6207,
+          "like_count": 299,
+          "quote_count": 1,
+          "reply_count": 15,
+          "retweet_count": 25
+        },
+        "reply_settings": "everyone",
+        "text": "以下范上 手势动作 | GosickVRC https://t.co/XBSKosHQWJ #booth_pm https://t.co/onbCf0jCKU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T08:46:05.000Z",
+        "description": "non-reflection",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "catsuki.cc",
+                "end": 23,
+                "expanded_url": "http://catsuki.cc",
+                "start": 0,
+                "url": "https://t.co/HEkBb94kyF"
+              }
+            ]
+          }
+        },
+        "id": "1552213521253150720",
+        "is_identity_verified": true,
+        "location": "acnekot.64",
+        "most_recent_tweet_id": "2124701608990949715",
+        "name": "好奇猫a",
+        "pinned_tweet_id": "2001124764614803926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552213521253150720/1780231074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101168404732493824/JIak13Xx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2712,
+          "following_count": 807,
+          "like_count": 105854,
+          "listed_count": 8,
+          "media_count": 4353,
+          "tweet_count": 18335
+        },
+        "url": "https://t.co/HEkBb94kyF",
+        "username": "acnekot",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-05T19:27:57.000Z",
+        "description": "日常 创作 转推 书签",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/gosicking",
+                "end": 23,
+                "expanded_url": "https://lit.link/gosicking",
+                "start": 0,
+                "url": "https://t.co/3gkxfUZ6nM"
+              }
+            ]
+          }
+        },
+        "id": "1577742377564835840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124660987257335921",
+        "name": "Gosick維包",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1577742377564835840/1777982036",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040525313172795392/1HUTJJoh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 371,
+          "following_count": 438,
+          "like_count": 5757,
+          "listed_count": 3,
+          "media_count": 454,
+          "tweet_count": 3606
+        },
+        "url": "https://t.co/3gkxfUZ6nM",
+        "username": "weibaozi1236",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

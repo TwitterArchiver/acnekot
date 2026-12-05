@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552213521253150720",
+    "conversation_id": "2111764890314789276",
+    "created_at": "2026-10-18T10:27:52.000Z",
+    "display_text_range": [
+      14,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T11:27:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111766203484217839"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "972844245353574402",
+          "start": 0,
+          "username": "Hen000000hen"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111766203484217839",
+    "in_reply_to_user_id": "972844245353574402",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111764890314789276",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Hen000000hen WTF"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1440,
+        "media_key": "3_2111764883843006465",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU5--SabQAEJbzG.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552213521253150720",
+        "conversation_id": "2111764890314789276",
+        "created_at": "2026-10-18T10:27:52.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T11:27:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111766203484217839"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "972844245353574402",
+              "start": 0,
+              "username": "Hen000000hen"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111766203484217839",
+        "in_reply_to_user_id": "972844245353574402",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111764890314789276",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Hen000000hen WTF"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111764883843006465"
+          ]
+        },
+        "author_id": "972844245353574402",
+        "conversation_id": "2111764890314789276",
+        "created_at": "2026-10-18T10:22:39.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T11:22:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111764890314789276"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/DWd3RPvA54",
+              "end": 23,
+              "expanded_url": "https://x.com/Hen000000hen/status/2111764890314789276/photo/1",
+              "media_key": "3_2111764883843006465",
+              "start": 0,
+              "url": "https://t.co/DWd3RPvA54"
+            },
+            {
+              "display_url": "x.com/acnekot/status…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/acnekot/status/2111722514611360045",
+              "start": 24,
+              "url": "https://t.co/CdnCrfVN0L"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111764890314789276",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2111764883843006465"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111722514611360045",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/DWd3RPvA54 https://t.co/CdnCrfVN0L"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T08:46:05.000Z",
+        "description": "non-reflection",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "catsuki.cc",
+                "end": 23,
+                "expanded_url": "http://catsuki.cc",
+                "start": 0,
+                "url": "https://t.co/HEkBb94kyF"
+              }
+            ]
+          }
+        },
+        "id": "1552213521253150720",
+        "is_identity_verified": true,
+        "location": "acnekot.64",
+        "most_recent_tweet_id": "2111766203484217839",
+        "name": "好奇猫a",
+        "pinned_tweet_id": "2001124764614803926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552213521253150720/1780231074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101168404732493824/JIak13Xx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2624,
+          "following_count": 828,
+          "like_count": 101169,
+          "listed_count": 9,
+          "media_count": 4237,
+          "tweet_count": 17843
+        },
+        "url": "https://t.co/HEkBb94kyF",
+        "username": "acnekot",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-03-11T14:38:37.000Z",
+        "description": "Nameless indie dev 可能是個大DD",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "muisnow.dev",
+                "end": 23,
+                "expanded_url": "https://muisnow.dev",
+                "start": 0,
+                "url": "https://t.co/cnigAo7AJT"
+              }
+            ]
+          }
+        },
+        "id": "972844245353574402",
+        "is_identity_verified": false,
+        "location": "NAP Social",
+        "most_recent_tweet_id": "2111764890314789276",
+        "name": "Muisnow",
+        "pinned_tweet_id": "1963936553685881090",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/972844245353574402/1688217284",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068361530031398912/TOgrtTYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 50,
+          "following_count": 1119,
+          "like_count": 71401,
+          "listed_count": 0,
+          "media_count": 519,
+          "tweet_count": 1819
+        },
+        "url": "https://t.co/cnigAo7AJT",
+        "username": "Hen000000hen",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

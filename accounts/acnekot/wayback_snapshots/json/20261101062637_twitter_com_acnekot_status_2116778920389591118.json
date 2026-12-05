@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552213521253150720",
+    "conversation_id": "2116513521337069794",
+    "created_at": "2026-11-01T06:26:37.000Z",
+    "display_text_range": [
+      15,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T07:26:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116778920389591118"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1824818251316215809",
+          "start": 0,
+          "username": "Loopersjoucho"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116778920389591118",
+    "in_reply_to_user_id": "1824818251316215809",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116776042136478095",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Loopersjoucho 325大学习"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552213521253150720",
+        "conversation_id": "2116513521337069794",
+        "created_at": "2026-11-01T06:26:37.000Z",
+        "display_text_range": [
+          15,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T07:26:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116778920389591118"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1824818251316215809",
+              "start": 0,
+              "username": "Loopersjoucho"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116778920389591118",
+        "in_reply_to_user_id": "1824818251316215809",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116776042136478095",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Loopersjoucho 325大学习"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1824818251316215809",
+        "conversation_id": "2116513521337069794",
+        "created_at": "2026-11-01T06:15:10.000Z",
+        "display_text_range": [
+          9,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T07:15:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116776042136478095"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1552213521253150720",
+              "start": 0,
+              "username": "acnekot"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116776042136478095",
+        "in_reply_to_user_id": "1552213521253150720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116513521337069794",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@acnekot 把15.0打到100.3087%，一个加325分"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T08:46:05.000Z",
+        "description": "non-reflection",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "catsuki.cc",
+                "end": 23,
+                "expanded_url": "http://catsuki.cc",
+                "start": 0,
+                "url": "https://t.co/HEkBb94kyF"
+              }
+            ]
+          }
+        },
+        "id": "1552213521253150720",
+        "is_identity_verified": true,
+        "location": "acnekot.64",
+        "most_recent_tweet_id": "2116778920389591118",
+        "name": "好奇猫a",
+        "pinned_tweet_id": "2001124764614803926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552213521253150720/1780231074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101168404732493824/JIak13Xx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2647,
+          "following_count": 833,
+          "like_count": 102514,
+          "listed_count": 9,
+          "media_count": 4265,
+          "tweet_count": 17963
+        },
+        "url": "https://t.co/HEkBb94kyF",
+        "username": "acnekot",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-17T14:39:21.000Z",
+        "description": "“如你所愿”\n音乐/音游/wota艺/动漫/舟批/库狗，呃好像没有啥太多的成分了，fps低手\n缺少情緒只能依靠音乐来调动了-w-\n自认超级阴暗b实际混了互联网之后发现自己只是死宅的阴湿罢了（？）；\n好想成为人类啊；\n社恐不敢跟人说话但是请可爱的人都来找我玩！",
+        "id": "1824818251316215809",
+        "is_identity_verified": false,
+        "location": "月面区域",
+        "most_recent_tweet_id": "2116776042136478095",
+        "name": "時廻星jch",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1824818251316215809/1768915837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1824821164818190336/obSF1DEY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 94,
+          "following_count": 1108,
+          "like_count": 29436,
+          "listed_count": 0,
+          "media_count": 185,
+          "tweet_count": 1763
+        },
+        "url": "",
+        "username": "Loopersjoucho",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

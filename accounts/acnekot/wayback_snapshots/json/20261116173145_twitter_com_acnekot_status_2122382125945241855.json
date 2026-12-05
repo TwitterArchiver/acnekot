@@ -1,0 +1,533 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2121980610373947392"
+      ],
+      "media_source_tweet_id": [
+        "2121980627683873174"
+      ]
+    },
+    "author_id": "1552213521253150720",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1196446161223028736",
+          "name": "Social media"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "id": "1196446161223028736",
+          "name": "Social media"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10029382357",
+          "name": "YouTube"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10029382357",
+          "name": "YouTube"
+        }
+      }
+    ],
+    "conversation_id": "2122382125945241855",
+    "created_at": "2026-11-16T17:31:45.000Z",
+    "display_text_range": [
+      0,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T18:31:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122382125945241855"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 29,
+          "start": 21,
+          "tag": "レイニーブーツ"
+        },
+        {
+          "end": 34,
+          "start": 30,
+          "tag": "稲葉曇"
+        },
+        {
+          "end": 47,
+          "start": 35,
+          "tag": "osagechanFA"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1617871161655988226",
+          "start": 3,
+          "username": "Shacheese_Orcas"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/HbjIxMIMgV",
+          "end": 71,
+          "expanded_url": "https://x.com/Shacheese_Orcas/status/2121980627683873174/photo/1",
+          "media_key": "16_2121980610373947392",
+          "start": 48,
+          "url": "https://t.co/HbjIxMIMgV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122382125945241855",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "16_2121980610373947392"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 20
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121980627683873174",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Shacheese_Orcas: #レイニーブーツ #稲葉曇　#osagechanFA https://t.co/HbjIxMIMgV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1500,
+        "media_key": "16_2121980610373947392",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HXLKH1WbEAAejGu.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HXLKH1WbEAAejGu.mp4"
+          }
+        ],
+        "width": 2000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2121980610373947392"
+          ],
+          "media_source_tweet_id": [
+            "2121980627683873174"
+          ]
+        },
+        "author_id": "1552213521253150720",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10029382357",
+              "name": "YouTube"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10029382357",
+              "name": "YouTube"
+            }
+          }
+        ],
+        "conversation_id": "2122382125945241855",
+        "created_at": "2026-11-16T17:31:45.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T18:31:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122382125945241855"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 29,
+              "start": 21,
+              "tag": "レイニーブーツ"
+            },
+            {
+              "end": 34,
+              "start": 30,
+              "tag": "稲葉曇"
+            },
+            {
+              "end": 47,
+              "start": 35,
+              "tag": "osagechanFA"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1617871161655988226",
+              "start": 3,
+              "username": "Shacheese_Orcas"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HbjIxMIMgV",
+              "end": 71,
+              "expanded_url": "https://x.com/Shacheese_Orcas/status/2121980627683873174/photo/1",
+              "media_key": "16_2121980610373947392",
+              "start": 48,
+              "url": "https://t.co/HbjIxMIMgV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122382125945241855",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "16_2121980610373947392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 20
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121980627683873174",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Shacheese_Orcas: #レイニーブーツ #稲葉曇　#osagechanFA https://t.co/HbjIxMIMgV"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2121980610373947392"
+          ]
+        },
+        "author_id": "1617871161655988226",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10029382357",
+              "name": "YouTube"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10029382357",
+              "name": "YouTube"
+            }
+          }
+        ],
+        "conversation_id": "2121980627683873174",
+        "created_at": "2026-11-15T14:56:20.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T15:56:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121980627683873174"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 8,
+              "start": 0,
+              "tag": "レイニーブーツ"
+            },
+            {
+              "end": 13,
+              "start": 9,
+              "tag": "稲葉曇"
+            },
+            {
+              "end": 26,
+              "start": 14,
+              "tag": "osagechanFA"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HbjIxMIMgV",
+              "end": 50,
+              "expanded_url": "https://x.com/Shacheese_Orcas/status/2121980627683873174/photo/1",
+              "media_key": "16_2121980610373947392",
+              "start": 27,
+              "url": "https://t.co/HbjIxMIMgV"
+            },
+            {
+              "display_url": "x.com/shacheese_orca…",
+              "end": 74,
+              "expanded_url": "https://twitter.com/shacheese_orcas/status/2121949163743240601",
+              "start": 51,
+              "url": "https://t.co/OAU5HeB8oL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121980627683873174",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "16_2121980610373947392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 602,
+          "like_count": 73,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 20
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121949163743240601",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "#レイニーブーツ #稲葉曇　#osagechanFA https://t.co/HbjIxMIMgV https://t.co/OAU5HeB8oL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T08:46:05.000Z",
+        "description": "non-reflection",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "catsuki.cc",
+                "end": 23,
+                "expanded_url": "http://catsuki.cc",
+                "start": 0,
+                "url": "https://t.co/HEkBb94kyF"
+              }
+            ]
+          }
+        },
+        "id": "1552213521253150720",
+        "is_identity_verified": true,
+        "location": "acnekot.64",
+        "most_recent_tweet_id": "2122382125945241855",
+        "name": "好奇猫a",
+        "pinned_tweet_id": "2001124764614803926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552213521253150720/1780231074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101168404732493824/JIak13Xx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2726,
+          "following_count": 811,
+          "like_count": 105238,
+          "listed_count": 9,
+          "media_count": 4333,
+          "tweet_count": 18253
+        },
+        "url": "https://t.co/HEkBb94kyF",
+        "username": "acnekot",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-24T13:06:16.000Z",
+        "description": "稲葉曇が好き",
+        "id": "1617871161655988226",
+        "is_identity_verified": false,
+        "location": "偏に同じ風の前の塵",
+        "most_recent_tweet_id": "2122272349789835551",
+        "name": "しゃちそぐ",
+        "pinned_tweet_id": "2018292190162850183",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1617871161655988226/1709574748",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040419724325277696/gv0kK-4k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 203,
+          "following_count": 569,
+          "like_count": 26856,
+          "listed_count": 3,
+          "media_count": 764,
+          "tweet_count": 6260
+        },
+        "url": "",
+        "username": "Shacheese_Orcas",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

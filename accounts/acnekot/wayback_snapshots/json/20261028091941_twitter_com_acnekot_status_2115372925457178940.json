@@ -1,0 +1,196 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552213521253150720",
+    "conversation_id": "2115358450251370850",
+    "created_at": "2026-10-28T09:19:41.000Z",
+    "display_text_range": [
+      15,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T10:19:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115372925457178940"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1453225475468320776",
+          "start": 0,
+          "username": "BG6HNY_BH6BEZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115372925457178940",
+    "in_reply_to_user_id": "1453225475468320776",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115372862706168278",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BG6HNY_BH6BEZ 我去不早说"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2115372862706168278].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2115372862706168278",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2115372862706168278"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552213521253150720",
+        "conversation_id": "2115358450251370850",
+        "created_at": "2026-10-28T09:19:41.000Z",
+        "display_text_range": [
+          15,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T10:19:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115372925457178940"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1453225475468320776",
+              "start": 0,
+              "username": "BG6HNY_BH6BEZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115372925457178940",
+        "in_reply_to_user_id": "1453225475468320776",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115372862706168278",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BG6HNY_BH6BEZ 我去不早说"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T08:46:05.000Z",
+        "description": "non-reflection",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "catsuki.cc",
+                "end": 23,
+                "expanded_url": "http://catsuki.cc",
+                "start": 0,
+                "url": "https://t.co/HEkBb94kyF"
+              }
+            ]
+          }
+        },
+        "id": "1552213521253150720",
+        "is_identity_verified": true,
+        "location": "acnekot.64",
+        "most_recent_tweet_id": "2115372925457178940",
+        "name": "好奇猫a",
+        "pinned_tweet_id": "2001124764614803926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552213521253150720/1780231074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101168404732493824/JIak13Xx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2638,
+          "following_count": 831,
+          "like_count": 102118,
+          "listed_count": 9,
+          "media_count": 4254,
+          "tweet_count": 17909
+        },
+        "url": "https://t.co/HEkBb94kyF",
+        "username": "acnekot",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2021-10-27T05:02:23.000Z",
+        "description": "这里是Izumi Chino | DXer&DXpeditor | 是个妹控，骨科玩家 | BH6BEZ/BG6HNY | アマチュア無線局ＢＨ６ＢＥＺ／ＢＧ６ＨＮＹ / ＢＩ６ＤＸ | C / Assembly / Rust | 业余CTFer | 一般路过CHUNITHM玩家",
+        "id": "1453225475468320776",
+        "is_identity_verified": false,
+        "location": "Koto-ku, Tokyo",
+        "most_recent_tweet_id": "2111478274719355377",
+        "name": "Izumi Chino@What's the next stop?",
+        "pinned_tweet_id": "1744452658289918356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1453225475468320776/1669679704",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1658397707927711745/rUeH4Rcl_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 699,
+          "following_count": 396,
+          "like_count": 6395,
+          "listed_count": 2,
+          "media_count": 299,
+          "tweet_count": 1530
+        },
+        "url": "",
+        "username": "BG6HNY_BH6BEZ",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

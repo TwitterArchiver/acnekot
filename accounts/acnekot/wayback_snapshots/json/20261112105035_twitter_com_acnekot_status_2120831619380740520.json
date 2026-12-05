@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552213521253150720",
+    "conversation_id": "2120814384369074378",
+    "created_at": "2026-11-12T10:50:35.000Z",
+    "display_text_range": [
+      15,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T11:50:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120831619380740520"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1144143792",
+          "start": 0,
+          "username": "__Crazy_Kid__"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120831619380740520",
+    "in_reply_to_user_id": "1144143792",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120814384369074378",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@__Crazy_Kid__ 如果是在国内的话公司代表人的浮木将会处于量子叠加态"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 520,
+        "media_key": "3_2120813954641629184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW6lDiEbEAAFRyI.jpg",
+        "width": 1150
+      },
+      {
+        "height": 230,
+        "media_key": "3_2120813978700091392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW6lE7saEAA5f6b.jpg",
+        "width": 1114
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552213521253150720",
+        "conversation_id": "2120814384369074378",
+        "created_at": "2026-11-12T10:50:35.000Z",
+        "display_text_range": [
+          15,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T11:50:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120831619380740520"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1144143792",
+              "start": 0,
+              "username": "__Crazy_Kid__"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120831619380740520",
+        "in_reply_to_user_id": "1144143792",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120814384369074378",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@__Crazy_Kid__ 如果是在国内的话公司代表人的浮木将会处于量子叠加态"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120813954641629184",
+            "3_2120813978700091392"
+          ]
+        },
+        "author_id": "1144143792",
+        "conversation_id": "2120814384369074378",
+        "created_at": "2026-11-12T09:42:06.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T10:42:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120814384369074378"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dbyoiBfshE",
+              "end": 90,
+              "expanded_url": "https://x.com/__Crazy_Kid__/status/2120814384369074378/photo/1",
+              "media_key": "3_2120813954641629184",
+              "start": 67,
+              "url": "https://t.co/dbyoiBfshE"
+            },
+            {
+              "display_url": "pic.x.com/dbyoiBfshE",
+              "end": 90,
+              "expanded_url": "https://x.com/__Crazy_Kid__/status/2120814384369074378/photo/1",
+              "media_key": "3_2120813978700091392",
+              "start": 67,
+              "url": "https://t.co/dbyoiBfshE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120814384369074378",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120813954641629184"
+          },
+          {
+            "media_key": "3_2120813978700091392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1671,
+          "like_count": 39,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "也就你们日本人对这种现象这么宽容\n这要是搁中国，中国人只会觉得这个公司已经倒闭了\n负责技术的人多少都是降职或者被 fired 的程度 https://t.co/dbyoiBfshE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T08:46:05.000Z",
+        "description": "non-reflection",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "catsuki.cc",
+                "end": 23,
+                "expanded_url": "http://catsuki.cc",
+                "start": 0,
+                "url": "https://t.co/HEkBb94kyF"
+              }
+            ]
+          }
+        },
+        "id": "1552213521253150720",
+        "is_identity_verified": true,
+        "location": "acnekot.64",
+        "most_recent_tweet_id": "2120831619380740520",
+        "name": "好奇猫a",
+        "pinned_tweet_id": "2001124764614803926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552213521253150720/1780231074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101168404732493824/JIak13Xx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2710,
+          "following_count": 810,
+          "like_count": 103987,
+          "listed_count": 9,
+          "media_count": 4309,
+          "tweet_count": 18121
+        },
+        "url": "https://t.co/HEkBb94kyF",
+        "username": "acnekot",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-02-03T04:12:28.000Z",
+        "description": "Vibe系全栈开发(我是被迫的！) / Rhythm Game Fever /バンドリ! / 全网首台maimai痛车车主(四轮)\n我用数据漫游上网，无墙不挂梯合法合规！\n日本語勉強しています。\nBuilding https://t.co/7U2e6cDeZj",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "maimai-net.cn",
+                "end": 130,
+                "expanded_url": "https://maimai-net.cn/",
+                "start": 107,
+                "url": "https://t.co/7U2e6cDeZj"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "crazykid.moe",
+                "end": 23,
+                "expanded_url": "https://crazykid.moe/",
+                "start": 0,
+                "url": "https://t.co/bAk8eapyNo"
+              }
+            ]
+          }
+        },
+        "id": "1144143792",
+        "is_identity_verified": true,
+        "location": "中国",
+        "most_recent_tweet_id": "2120828577012941299",
+        "name": "CrazyKid",
+        "pinned_tweet_id": "1709067298974371886",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1144143792/1791219129",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1871838337549606912/3vqW7t43_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6536,
+          "following_count": 1453,
+          "like_count": 19893,
+          "listed_count": 36,
+          "media_count": 11421,
+          "tweet_count": 52413
+        },
+        "url": "https://t.co/bAk8eapyNo",
+        "username": "__Crazy_Kid__",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

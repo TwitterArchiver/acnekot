@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552213521253150720",
+    "conversation_id": "2110893128857350649",
+    "created_at": "2026-10-16T07:44:17.000Z",
+    "display_text_range": [
+      10,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T08:44:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111000259954696629"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1131908629320196097",
+          "start": 0,
+          "username": "uranplus"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111000259954696629",
+    "in_reply_to_user_id": "1131908629320196097",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110993080459370637",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@uranplus 开完其他的方案被气笑了的，用来用去回到claude的大手下了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552213521253150720",
+        "conversation_id": "2110893128857350649",
+        "created_at": "2026-10-16T07:44:17.000Z",
+        "display_text_range": [
+          10,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T08:44:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111000259954696629"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1131908629320196097",
+              "start": 0,
+              "username": "uranplus"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111000259954696629",
+        "in_reply_to_user_id": "1131908629320196097",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110993080459370637",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@uranplus 开完其他的方案被气笑了的，用来用去回到claude的大手下了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1131908629320196097",
+        "conversation_id": "2110893128857350649",
+        "created_at": "2026-10-16T07:15:45.000Z",
+        "display_text_range": [
+          9,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T08:15:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110993080459370637"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1552213521253150720",
+              "start": 0,
+              "username": "acnekot"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110993080459370637",
+        "in_reply_to_user_id": "1552213521253150720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110893128857350649",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@acnekot 笑死，\"随机指派再丢给 Claude\"，太真实了。价格战打到最后，用户连比价都懒得比——赢麻了的是我们。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T08:46:05.000Z",
+        "description": "non-reflection",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "catsuki.cc",
+                "end": 23,
+                "expanded_url": "http://catsuki.cc",
+                "start": 0,
+                "url": "https://t.co/HEkBb94kyF"
+              }
+            ]
+          }
+        },
+        "id": "1552213521253150720",
+        "is_identity_verified": true,
+        "location": "acnekot.64",
+        "most_recent_tweet_id": "2111000259954696629",
+        "name": "好奇猫a",
+        "pinned_tweet_id": "2001124764614803926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552213521253150720/1780231074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101168404732493824/JIak13Xx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2591,
+          "following_count": 825,
+          "like_count": 101007,
+          "listed_count": 9,
+          "media_count": 4230,
+          "tweet_count": 17820
+        },
+        "url": "https://t.co/HEkBb94kyF",
+        "username": "acnekot",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-05-24T13:03:41.000Z",
+        "description": "连续创业者",
+        "id": "1131908629320196097",
+        "is_identity_verified": false,
+        "location": "深圳",
+        "most_recent_tweet_id": "2110995865058017308",
+        "name": "Ray_wu",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1131908629320196097/1682408284",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009136727940845568/PkgyHSW6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 320,
+          "following_count": 353,
+          "like_count": 32,
+          "listed_count": 0,
+          "media_count": 54,
+          "tweet_count": 389
+        },
+        "url": "",
+        "username": "uranplus",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

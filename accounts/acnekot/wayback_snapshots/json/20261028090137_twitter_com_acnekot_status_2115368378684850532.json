@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552213521253150720",
+    "conversation_id": "2115368378684850532",
+    "created_at": "2026-10-28T09:01:37.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T10:01:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115368378684850532"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1546431985086009344",
+          "start": 3,
+          "username": "NL8526"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115368378684850532",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 36
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115156229379211336",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @NL8526: 😅​谷歌终于还是放大招了。现在所有 Root 后的手机都无法通过设备认证，彻底无法获得 STRONG 认证。\n\n​因为 GMS 是特殊权限应用，谷歌可以直接检测系统 Boot 是否被修改。只要发现 Boot 或 init_boot 分区被动过，不论你用多…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2115156227206590464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVqLYc8asAAD7XO.jpg",
+        "width": 940
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552213521253150720",
+        "conversation_id": "2115368378684850532",
+        "created_at": "2026-10-28T09:01:37.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T10:01:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115368378684850532"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1546431985086009344",
+              "start": 3,
+              "username": "NL8526"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115368378684850532",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 36
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115156229379211336",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @NL8526: 😅​谷歌终于还是放大招了。现在所有 Root 后的手机都无法通过设备认证，彻底无法获得 STRONG 认证。\n\n​因为 GMS 是特殊权限应用，谷歌可以直接检测系统 Boot 是否被修改。只要发现 Boot 或 init_boot 分区被动过，不论你用多…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115156227206590464"
+          ]
+        },
+        "author_id": "1546431985086009344",
+        "conversation_id": "2115156229379211336",
+        "created_at": "2026-10-27T18:58:37.000Z",
+        "display_text_range": [
+          0,
+          173
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T19:58:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115156229379211336"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UYmhazKpkE",
+              "end": 197,
+              "expanded_url": "https://x.com/NL8526/status/2115156229379211336/photo/1",
+              "media_key": "3_2115156227206590464",
+              "start": 174,
+              "url": "https://t.co/UYmhazKpkE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115156229379211336",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115156227206590464"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "😅​谷歌终于还是放大招了。现在所有 Root 后的手机都无法通过设备认证，彻底无法获得 STRONG 认证。\n\n​因为 GMS 是特殊权限应用，谷歌可以直接检测系统 Boot 是否被修改。只要发现 Boot 或 init_boot 分区被动过，不论你用多新多热的未吊销 Keybox，还是拿其他设备自签发的 Keybox，全都过不了 STRONG 认证——只能拿 BASIC 认证(🟢❌❌)，甚至直接都不给(❌❌❌)。\n​现在设备认证页面会直接显示“无法解决设备认证问题”或“提示重置设备”。PIF 换设备指纹也无济于事。\n\n​不过现在不升级新版 GMS 和商店，还有概率不被拉闸：一直用 PIF 指纹加本机指纹还能勉强维持认证；一旦本机的被拉闸了，就真的没办法了。\n​目前社区还没出解决办法，看得出来这次是真的困难。很多人还在乱刷模块、装 Keybox 碰运气，毕竟谷歌这个机制太黑盒了。\n\n​虽然这还算不上 Root 圈的寒冬，但打击确实挺大的，特别是很多国外软件对 STRONG 认证查得很严。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 181,
+          "impression_count": 48837,
+          "like_count": 363,
+          "quote_count": 18,
+          "reply_count": 52,
+          "retweet_count": 36
+        },
+        "reply_settings": "everyone",
+        "text": "😅​谷歌终于还是放大招了。现在所有 Root 后的手机都无法通过设备认证，彻底无法获得 STRONG 认证。\n\n​因为 GMS 是特殊权限应用，谷歌可以直接检测系统 Boot 是否被修改。只要发现 Boot 或 init_boot 分区被动过，不论你用多新多热的未吊销 Keybox，还是拿其他设备自签发的 Keybox，全都过不了 STRONG https://t.co/UYmhazKpkE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T08:46:05.000Z",
+        "description": "non-reflection",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "catsuki.cc",
+                "end": 23,
+                "expanded_url": "http://catsuki.cc",
+                "start": 0,
+                "url": "https://t.co/HEkBb94kyF"
+              }
+            ]
+          }
+        },
+        "id": "1552213521253150720",
+        "is_identity_verified": true,
+        "location": "acnekot.64",
+        "most_recent_tweet_id": "2115368378684850532",
+        "name": "好奇猫a",
+        "pinned_tweet_id": "2001124764614803926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552213521253150720/1780231074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101168404732493824/JIak13Xx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2638,
+          "following_count": 831,
+          "like_count": 102072,
+          "listed_count": 9,
+          "media_count": 4253,
+          "tweet_count": 17904
+        },
+        "url": "https://t.co/HEkBb94kyF",
+        "username": "acnekot",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-11T09:51:43.000Z",
+        "description": "😺AuDHD BPD低能量猫 ♍ISFP-T BMI17.7 🎹钢专/数码/音游/MC 📚大一已成年/努力经营自己/小透明/友好欢迎dm ✨本人照片在亮点 🩷互fo私 🚀裡號@8526nl",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 94,
+                "start": 87,
+                "username": "8526nl"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "8526.nl",
+                "end": 23,
+                "expanded_url": "http://8526.nl",
+                "start": 0,
+                "url": "https://t.co/ywtMqYYx19"
+              }
+            ]
+          }
+        },
+        "id": "1546431985086009344",
+        "is_identity_verified": true,
+        "location": "了解更多 个人站➡️",
+        "most_recent_tweet_id": "2115359716490756597",
+        "name": "柠凉",
+        "pinned_tweet_id": "2076585301355684108",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1546431985086009344/1791394238",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106660532979970048/Fph_c5Y6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5046,
+          "following_count": 1226,
+          "like_count": 34776,
+          "listed_count": 10,
+          "media_count": 447,
+          "tweet_count": 1712
+        },
+        "url": "https://t.co/ywtMqYYx19",
+        "username": "NL8526",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

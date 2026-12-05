@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125426887849869312"
+      ],
+      "media_source_tweet_id": [
+        "2125426892878807269"
+      ]
+    },
+    "author_id": "1552213521253150720",
+    "conversation_id": "2125649527139151878",
+    "created_at": "2026-11-25T17:55:14.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T18:55:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125649527139151878"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "291283805",
+          "start": 3,
+          "username": "RekuMczk"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/yiuR1okNmt",
+          "end": 57,
+          "expanded_url": "https://x.com/RekuMczk/status/2125426892878807269/photo/1",
+          "media_key": "3_2125426887849869312",
+          "start": 34,
+          "url": "https://t.co/yiuR1okNmt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125649527139151878",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2125426887849869312"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 46
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125426892878807269",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @RekuMczk: 明日は朝からこれにならせていただきます https://t.co/yiuR1okNmt"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 322,
+        "media_key": "3_2125426887849869312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX8IflZbAAA4J9n.jpg",
+        "width": 317
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125426887849869312"
+          ],
+          "media_source_tweet_id": [
+            "2125426892878807269"
+          ]
+        },
+        "author_id": "1552213521253150720",
+        "conversation_id": "2125649527139151878",
+        "created_at": "2026-11-25T17:55:14.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T18:55:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125649527139151878"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "291283805",
+              "start": 3,
+              "username": "RekuMczk"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/yiuR1okNmt",
+              "end": 57,
+              "expanded_url": "https://x.com/RekuMczk/status/2125426892878807269/photo/1",
+              "media_key": "3_2125426887849869312",
+              "start": 34,
+              "url": "https://t.co/yiuR1okNmt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125649527139151878",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125426887849869312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 46
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125426892878807269",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @RekuMczk: 明日は朝からこれにならせていただきます https://t.co/yiuR1okNmt"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125426887849869312"
+          ]
+        },
+        "author_id": "291283805",
+        "conversation_id": "2125426892878807269",
+        "created_at": "2026-11-25T03:10:34.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T04:10:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125426892878807269"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yiuR1okNmt",
+              "end": 43,
+              "expanded_url": "https://x.com/RekuMczk/status/2125426892878807269/photo/1",
+              "media_key": "3_2125426887849869312",
+              "start": 20,
+              "url": "https://t.co/yiuR1okNmt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125426892878807269",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125426887849869312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 30,
+          "impression_count": 11634,
+          "like_count": 636,
+          "quote_count": 9,
+          "reply_count": 4,
+          "retweet_count": 46
+        },
+        "reply_settings": "everyone",
+        "text": "明日は朝からこれにならせていただきます https://t.co/yiuR1okNmt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T08:46:05.000Z",
+        "description": "non-reflection",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "catsuki.cc",
+                "end": 23,
+                "expanded_url": "http://catsuki.cc",
+                "start": 0,
+                "url": "https://t.co/HEkBb94kyF"
+              }
+            ]
+          }
+        },
+        "id": "1552213521253150720",
+        "is_identity_verified": true,
+        "location": "acnekot.64",
+        "most_recent_tweet_id": "2125649527139151878",
+        "name": "好奇猫a",
+        "pinned_tweet_id": "2001124764614803926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552213521253150720/1780231074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101168404732493824/JIak13Xx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2711,
+          "following_count": 808,
+          "like_count": 106344,
+          "listed_count": 8,
+          "media_count": 4358,
+          "tweet_count": 18373
+        },
+        "url": "https://t.co/HEkBb94kyF",
+        "username": "acnekot",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-05-01T19:02:21.000Z",
+        "description": "フリーランス作編曲家｜Works：音楽ゲーム(CHUNITHM, maimai, オンゲキ, DDR, SDVX, ポラリスコード, EZ2ON, Muse Dash, Phigros 他多数)／VTuber, アイドル楽曲提供／サンリオVfes, Vket BGM制作など｜ご依頼は下記メールまで📨 #れくもち絵",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 157,
+                "start": 151,
+                "tag": "れくもち絵"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "rekumczk.com",
+                "end": 23,
+                "expanded_url": "https://rekumczk.com",
+                "start": 0,
+                "url": "https://t.co/fre6eZo9fd"
+              }
+            ]
+          }
+        },
+        "id": "291283805",
+        "is_identity_verified": false,
+        "location": "Contact : rekumczk@gmail.com",
+        "most_recent_tweet_id": "2125594169116889268",
+        "name": "Reku Mochizuki 🍜🔋",
+        "pinned_tweet_id": "2125425393822052669",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/291283805/1783463773",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039360284188667904/5bIePx6Y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24777,
+          "following_count": 3040,
+          "like_count": 85838,
+          "listed_count": 115,
+          "media_count": 6785,
+          "tweet_count": 29184
+        },
+        "url": "https://t.co/fre6eZo9fd",
+        "username": "RekuMczk",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

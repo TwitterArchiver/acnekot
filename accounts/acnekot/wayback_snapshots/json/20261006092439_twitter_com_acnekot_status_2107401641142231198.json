@@ -1,0 +1,384 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552213521253150720",
+    "conversation_id": "2107309422821487081",
+    "created_at": "2026-10-06T09:24:39.000Z",
+    "display_text_range": [
+      13,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T10:24:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107401641142231198"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1611680053187981313",
+          "start": 0,
+          "username": "DaHuangCore"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107401641142231198",
+    "in_reply_to_user_id": "1611680053187981313",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107309422821487081",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@DaHuangCore ac+最有用的一集"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2107309412138573824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT6qvs5bYAAPQXD.jpg",
+        "width": 1440
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2107309412176261120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT6qvtCacAABHCN.jpg",
+        "width": 1537
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552213521253150720",
+        "conversation_id": "2107309422821487081",
+        "created_at": "2026-10-06T09:24:39.000Z",
+        "display_text_range": [
+          13,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T10:24:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107401641142231198"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1611680053187981313",
+              "start": 0,
+              "username": "DaHuangCore"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107401641142231198",
+        "in_reply_to_user_id": "1611680053187981313",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107309422821487081",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DaHuangCore ac+最有用的一集"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107309412138573824",
+            "3_2107309412176261120"
+          ]
+        },
+        "author_id": "1611680053187981313",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10024011738",
+              "name": "Apple - iPhone"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          }
+        ],
+        "conversation_id": "2107309422821487081",
+        "created_at": "2026-10-06T03:18:12.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T04:18:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107309422821487081"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hWrQB1M9TA",
+              "end": 64,
+              "expanded_url": "https://x.com/DaHuangCore/status/2107309422821487081/photo/1",
+              "media_key": "3_2107309412138573824",
+              "start": 41,
+              "url": "https://t.co/hWrQB1M9TA"
+            },
+            {
+              "display_url": "pic.x.com/hWrQB1M9TA",
+              "end": 64,
+              "expanded_url": "https://x.com/DaHuangCore/status/2107309422821487081/photo/1",
+              "media_key": "3_2107309412176261120",
+              "start": 41,
+              "url": "https://t.co/hWrQB1M9TA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107309422821487081",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107309412138573824"
+          },
+          {
+            "media_key": "3_2107309412176261120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 677,
+          "like_count": 18,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "shot on iphone\n手机被车碾了四下 居然触摸和内屏没死透 还好有ac https://t.co/hWrQB1M9TA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T08:46:05.000Z",
+        "description": "non-reflection",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "catsuki.cc",
+                "end": 23,
+                "expanded_url": "http://catsuki.cc",
+                "start": 0,
+                "url": "https://t.co/HEkBb94kyF"
+              }
+            ]
+          }
+        },
+        "id": "1552213521253150720",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2107401641142231198",
+        "name": "好奇猫a",
+        "pinned_tweet_id": "2001124764614803926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552213521253150720/1780231074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101168404732493824/JIak13Xx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2574,
+          "following_count": 826,
+          "like_count": 99792,
+          "listed_count": 9,
+          "media_count": 4198,
+          "tweet_count": 17692
+        },
+        "url": "https://t.co/HEkBb94kyF",
+        "username": "acnekot",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-07T11:04:09.000Z",
+        "description": "小馋猫 ♪(^∇^*) \n互fo🉑！\n中文 OK / English OK / 日本語 OK",
+        "id": "1611680053187981313",
+        "is_identity_verified": true,
+        "location": "Mars",
+        "most_recent_tweet_id": "2107357945843605982",
+        "name": "大黄今天吃什么",
+        "pinned_tweet_id": "2035902492320702963",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1611680053187981313/1776151330",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1773057476486922244/82W-UdLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 402,
+          "following_count": 208,
+          "like_count": 1548,
+          "listed_count": 1,
+          "media_count": 346,
+          "tweet_count": 954
+        },
+        "url": "",
+        "username": "DaHuangCore",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

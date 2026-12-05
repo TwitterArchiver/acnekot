@@ -1,0 +1,326 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552213521253150720",
+    "conversation_id": "2055325876007637494",
+    "created_at": "2026-11-17T13:08:42.000Z",
+    "display_text_range": [
+      17,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T14:08:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122678315169591785"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "134378575",
+          "start": 0,
+          "username": "kanone_alcoholi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122678315169591785",
+    "in_reply_to_user_id": "134378575",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2055325876007637494",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kanone_alcoholi RIP."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552213521253150720",
+        "conversation_id": "2055325876007637494",
+        "created_at": "2026-11-17T13:08:42.000Z",
+        "display_text_range": [
+          17,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T14:08:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122678315169591785"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "134378575",
+              "start": 0,
+              "username": "kanone_alcoholi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122678315169591785",
+        "in_reply_to_user_id": "134378575",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2055325876007637494",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kanone_alcoholi RIP."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "134378575",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Weather",
+              "id": "857083369514876928",
+              "name": "Weather"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Geology",
+              "id": "847897009281355776",
+              "name": "Geology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1352693397153222656",
+              "name": "Volcanology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1352693397153222656",
+              "name": "Volcanology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for all fields of study, e.g., futurology, microbiology ",
+              "id": "164",
+              "name": "Fields of study"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1352693397153222656",
+              "name": "Volcanology"
+            }
+          }
+        ],
+        "conversation_id": "2055325876007637494",
+        "created_at": "2026-05-15T16:34:09.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-05-15T17:34:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2055325876007637494"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2055325876007637494",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 24,
+          "impression_count": 117726,
+          "like_count": 301,
+          "quote_count": 2,
+          "reply_count": 202,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "風林火山良かった…！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T08:46:05.000Z",
+        "description": "non-reflection",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "catsuki.cc",
+                "end": 23,
+                "expanded_url": "http://catsuki.cc",
+                "start": 0,
+                "url": "https://t.co/HEkBb94kyF"
+              }
+            ]
+          }
+        },
+        "id": "1552213521253150720",
+        "is_identity_verified": true,
+        "location": "acnekot.64",
+        "most_recent_tweet_id": "2122678315169591785",
+        "name": "好奇猫a",
+        "pinned_tweet_id": "2001124764614803926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552213521253150720/1780231074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101168404732493824/JIak13Xx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2726,
+          "following_count": 811,
+          "like_count": 105359,
+          "listed_count": 9,
+          "media_count": 4333,
+          "tweet_count": 18262
+        },
+        "url": "https://t.co/HEkBb94kyF",
+        "username": "acnekot",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-04-18T07:18:28.000Z",
+        "description": "Kardia Rec. メアド:kanone.nrgあっとhttps://t.co/tXCJk7BMLO\n音楽作ってます。\n音ゲー「DJMAX」「maimai」「CHUNITHM」「SOUND VOLTEX」「ポップンミュージック」「VOEZ」等\n編曲「Catch me! モンスター娘」等",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "gmail.com",
+                "end": 52,
+                "expanded_url": "http://gmail.com",
+                "start": 29,
+                "url": "https://t.co/tXCJk7BMLO"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "soundcloud.com/kanone",
+                "end": 23,
+                "expanded_url": "http://soundcloud.com/kanone",
+                "start": 0,
+                "url": "https://t.co/U7VbHae9bE"
+              }
+            ]
+          }
+        },
+        "id": "134378575",
+        "is_identity_verified": false,
+        "location": "ダブステ列島恋物語",
+        "most_recent_tweet_id": "2079886364028592375",
+        "name": "kanone",
+        "pinned_tweet_id": "1981712269852766618",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/134378575/1700060562",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/959858224311648256/ZUHZwnLo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7907,
+          "following_count": 1143,
+          "like_count": 24761,
+          "listed_count": 110,
+          "media_count": 1345,
+          "tweet_count": 10648
+        },
+        "url": "https://t.co/U7VbHae9bE",
+        "username": "kanone_alcoholi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

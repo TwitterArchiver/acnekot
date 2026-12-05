@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552213521253150720",
+    "conversation_id": "2117809563898671468",
+    "created_at": "2026-11-04T14:40:00.000Z",
+    "display_text_range": [
+      10,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T15:40:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117990251406971005"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2651033244",
+          "start": 0,
+          "username": "sulinixl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117990251406971005",
+    "in_reply_to_user_id": "2651033244",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117988797325688927",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sulinixl 因为我压根不是专业人士"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552213521253150720",
+        "conversation_id": "2117809563898671468",
+        "created_at": "2026-11-04T14:40:00.000Z",
+        "display_text_range": [
+          10,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T15:40:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117990251406971005"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2651033244",
+              "start": 0,
+              "username": "sulinixl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117990251406971005",
+        "in_reply_to_user_id": "2651033244",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117988797325688927",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sulinixl 因为我压根不是专业人士"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2651033244",
+        "conversation_id": "2117809563898671468",
+        "created_at": "2026-11-04T14:34:14.000Z",
+        "display_text_range": [
+          9,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T15:34:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117988797325688927"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1552213521253150720",
+              "start": 0,
+              "username": "acnekot"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117988797325688927",
+        "in_reply_to_user_id": "1552213521253150720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117809563898671468",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@acnekot 缺乏基本的技术基础认知"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T08:46:05.000Z",
+        "description": "non-reflection",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "catsuki.cc",
+                "end": 23,
+                "expanded_url": "http://catsuki.cc",
+                "start": 0,
+                "url": "https://t.co/HEkBb94kyF"
+              }
+            ]
+          }
+        },
+        "id": "1552213521253150720",
+        "is_identity_verified": true,
+        "location": "acnekot.64",
+        "most_recent_tweet_id": "2117990251406971005",
+        "name": "好奇猫a",
+        "pinned_tweet_id": "2001124764614803926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552213521253150720/1780231074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101168404732493824/JIak13Xx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2698,
+          "following_count": 831,
+          "like_count": 102793,
+          "listed_count": 9,
+          "media_count": 4274,
+          "tweet_count": 18010
+        },
+        "url": "https://t.co/HEkBb94kyF",
+        "username": "acnekot",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-07-16T13:31:03.000Z",
+        "description": "",
+        "id": "2651033244",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117988797325688927",
+        "name": "gvm.su",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2651033244/1563343879",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1151373465955401728/v3dCRxgC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 54,
+          "following_count": 153,
+          "like_count": 5943,
+          "listed_count": 1,
+          "media_count": 74,
+          "tweet_count": 2323
+        },
+        "url": "",
+        "username": "sulinixl",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

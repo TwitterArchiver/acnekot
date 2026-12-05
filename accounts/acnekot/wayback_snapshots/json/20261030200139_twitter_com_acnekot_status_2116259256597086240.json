@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552213521253150720",
+    "conversation_id": "2116174772765888697",
+    "created_at": "2026-10-30T20:01:39.000Z",
+    "display_text_range": [
+      17,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T21:01:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116259256597086240"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1822380396497313792",
+          "start": 0,
+          "username": "FascinatingAnon"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "github.com/acnekot/XTrail",
+          "end": 40,
+          "expanded_url": "https://github.com/acnekot/XTrail",
+          "start": 17,
+          "status": 404,
+          "unwound_url": "https://github.com/acnekot/XTrail",
+          "url": "https://t.co/8dexSuYwrc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116259256597086240",
+    "in_reply_to_user_id": "1822380396497313792",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116209178520031488",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@FascinatingAnon https://t.co/8dexSuYwrc"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552213521253150720",
+        "conversation_id": "2116174772765888697",
+        "created_at": "2026-10-30T20:01:39.000Z",
+        "display_text_range": [
+          17,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T21:01:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116259256597086240"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1822380396497313792",
+              "start": 0,
+              "username": "FascinatingAnon"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "github.com/acnekot/XTrail",
+              "end": 40,
+              "expanded_url": "https://github.com/acnekot/XTrail",
+              "start": 17,
+              "status": 404,
+              "unwound_url": "https://github.com/acnekot/XTrail",
+              "url": "https://t.co/8dexSuYwrc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116259256597086240",
+        "in_reply_to_user_id": "1822380396497313792",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116209178520031488",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FascinatingAnon https://t.co/8dexSuYwrc"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1822380396497313792",
+        "conversation_id": "2116174772765888697",
+        "created_at": "2026-10-30T16:42:40.000Z",
+        "display_text_range": [
+          9,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T17:42:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116209178520031488"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1552213521253150720",
+              "start": 0,
+              "username": "acnekot"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116209178520031488",
+        "in_reply_to_user_id": "1552213521253150720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 19,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116174772765888697",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@acnekot 静候开源（）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T08:46:05.000Z",
+        "description": "non-reflection",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "catsuki.cc",
+                "end": 23,
+                "expanded_url": "http://catsuki.cc",
+                "start": 0,
+                "url": "https://t.co/HEkBb94kyF"
+              }
+            ]
+          }
+        },
+        "id": "1552213521253150720",
+        "is_identity_verified": true,
+        "location": "acnekot.64",
+        "most_recent_tweet_id": "2116259256597086240",
+        "name": "好奇猫a",
+        "pinned_tweet_id": "2001124764614803926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552213521253150720/1780231074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101168404732493824/JIak13Xx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2643,
+          "following_count": 832,
+          "like_count": 102459,
+          "listed_count": 9,
+          "media_count": 4265,
+          "tweet_count": 17949
+        },
+        "url": "https://t.co/HEkBb94kyF",
+        "username": "acnekot",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-10T21:12:13.000Z",
+        "description": "Be the Akari in the dark. | 备用账号：@Akari_Hana_25 | 裏@Minami_Hana_25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 33,
+                "username": "Akari_Hana_25"
+              },
+              {
+                "end": 66,
+                "start": 51,
+                "username": "Minami_Hana_25"
+              }
+            ]
+          }
+        },
+        "id": "1822380396497313792",
+        "is_identity_verified": false,
+        "location": "Ichihara-shi, Chiba",
+        "most_recent_tweet_id": "2116215303256555818",
+        "name": "Akari.",
+        "pinned_tweet_id": "2075968811602415919",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1822380396497313792/1791563229",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108595127765913603/RJ9Td-u6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1169,
+          "following_count": 1067,
+          "like_count": 25877,
+          "listed_count": 3,
+          "media_count": 2987,
+          "tweet_count": 15582
+        },
+        "url": "",
+        "username": "FascinatingAnon",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

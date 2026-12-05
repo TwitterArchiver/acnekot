@@ -1,0 +1,369 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115366420511178752"
+      ]
+    },
+    "author_id": "1552213521253150720",
+    "conversation_id": "2115354239929397505",
+    "created_at": "2026-10-28T08:53:51.000Z",
+    "display_text_range": [
+      13,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T09:53:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115366424885805373"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1602320477347000325",
+          "start": 0,
+          "username": "landiantech"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/6SBb7ZvyZ4",
+          "end": 76,
+          "expanded_url": "https://x.com/acnekot/status/2115366424885805373/photo/1",
+          "media_key": "3_2115366420511178752",
+          "start": 53,
+          "url": "https://t.co/6SBb7ZvyZ4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115366424885805373",
+    "in_reply_to_user_id": "1602320477347000325",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2115366420511178752"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115354239929397505",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@landiantech 现在的Edge是真难用吧😮‍💨120以前的版本我觉得挺好用的，后面越来越恶心了 https://t.co/6SBb7ZvyZ4"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 809,
+        "media_key": "3_2115366420511178752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVtKjUBbwAAF8ns.jpg",
+        "width": 1069
+      },
+      {
+        "height": 900,
+        "media_key": "3_2115354236804640768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVs_eILbsAAdQ-7.jpg",
+        "width": 1600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115366420511178752"
+          ]
+        },
+        "author_id": "1552213521253150720",
+        "conversation_id": "2115354239929397505",
+        "created_at": "2026-10-28T08:53:51.000Z",
+        "display_text_range": [
+          13,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T09:53:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115366424885805373"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1602320477347000325",
+              "start": 0,
+              "username": "landiantech"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6SBb7ZvyZ4",
+              "end": 76,
+              "expanded_url": "https://x.com/acnekot/status/2115366424885805373/photo/1",
+              "media_key": "3_2115366420511178752",
+              "start": 53,
+              "url": "https://t.co/6SBb7ZvyZ4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115366424885805373",
+        "in_reply_to_user_id": "1602320477347000325",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115366420511178752"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115354239929397505",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@landiantech 现在的Edge是真难用吧😮‍💨120以前的版本我觉得挺好用的，后面越来越恶心了 https://t.co/6SBb7ZvyZ4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115354236804640768"
+          ]
+        },
+        "author_id": "1602320477347000325",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10027232467",
+              "name": "Microsoft"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "description": "Microsoft Edge",
+              "id": "10052778497",
+              "name": "Microsoft Edge"
+            }
+          }
+        ],
+        "conversation_id": "2115354239929397505",
+        "created_at": "2026-10-28T08:05:26.000Z",
+        "display_text_range": [
+          0,
+          160
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T09:05:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115354239929397505"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 12,
+              "start": 9,
+              "tag": "微软"
+            },
+            {
+              "end": 31,
+              "start": 17,
+              "tag": "MicrosoftEdge"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0W2yUjqbGC",
+              "end": 184,
+              "expanded_url": "https://x.com/landiantech/status/2115354239929397505/photo/1",
+              "media_key": "3_2115354236804640768",
+              "start": 161,
+              "url": "https://t.co/0W2yUjqbGC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115354239929397505",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115354236804640768"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 12,
+                "start": 9,
+                "tag": "微软"
+              },
+              {
+                "end": 31,
+                "start": 17,
+                "tag": "MicrosoftEdge"
+              }
+            ]
+          },
+          "text": "浏览器选择联盟称 #微软 为推广 #MicrosoftEdge 浏览器不择手段，使用 10 种暗黑模式破坏用户体验。\n\n浏览器选择联盟列出的行为包括：使用必应搜索其他浏览器时顶部突出显示 Edge 宣传内容、用户切换默认浏览器后 PDF 等文件仍然使用 Edge 打开、系统内搜索和多种设置强制使用 Edge 打开等等。\n\n多次弹窗、额外的设置步骤和突出显示的推荐叠加后，会增加用户维持原有选择所需的时间和精力，最终导致用户被诱导切换为 Edge 浏览器。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 436,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "浏览器选择联盟称 #微软 为推广 #MicrosoftEdge 浏览器不择手段，使用 10 种暗黑模式破坏用户体验。\n\n浏览器选择联盟列出的行为包括：使用必应搜索其他浏览器时顶部突出显示 Edge 宣传内容、用户切换默认浏览器后 PDF 等文件仍然使用 Edge 打开、系统内搜索和多种设置强制使用 Edge 打开等等。 https://t.co/0W2yUjqbGC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T08:46:05.000Z",
+        "description": "non-reflection",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "catsuki.cc",
+                "end": 23,
+                "expanded_url": "http://catsuki.cc",
+                "start": 0,
+                "url": "https://t.co/HEkBb94kyF"
+              }
+            ]
+          }
+        },
+        "id": "1552213521253150720",
+        "is_identity_verified": true,
+        "location": "acnekot.64",
+        "most_recent_tweet_id": "2115366424885805373",
+        "name": "好奇猫a",
+        "pinned_tweet_id": "2001124764614803926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552213521253150720/1780231074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101168404732493824/JIak13Xx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2638,
+          "following_count": 831,
+          "like_count": 102064,
+          "listed_count": 9,
+          "media_count": 4253,
+          "tweet_count": 17903
+        },
+        "url": "https://t.co/HEkBb94kyF",
+        "username": "acnekot",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-12T15:12:39.000Z",
+        "description": "独立科技网站 - 蓝点网 / 感谢关注 / AI / 重度 Codex & Claude Code 用户",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "landian.news",
+                "end": 23,
+                "expanded_url": "https://www.landian.news/",
+                "start": 0,
+                "url": "https://t.co/AQRoCx3e7F"
+              }
+            ]
+          }
+        },
+        "id": "1602320477347000325",
+        "is_identity_verified": false,
+        "location": "土卫六",
+        "most_recent_tweet_id": "2115363632926318774",
+        "name": "蓝点网",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1602322985750532101/74lzDoYy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38345,
+          "following_count": 822,
+          "like_count": 6885,
+          "listed_count": 290,
+          "media_count": 7008,
+          "tweet_count": 18653
+        },
+        "url": "https://t.co/AQRoCx3e7F",
+        "username": "landiantech",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123343148558741504"
+      ]
+    },
+    "author_id": "1552213521253150720",
+    "conversation_id": "2123280239690432899",
+    "created_at": "2026-11-19T09:10:42.000Z",
+    "display_text_range": [
+      10,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T10:10:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123343196071838087"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1987885638038036480",
+          "start": 0,
+          "username": "mizorewww"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/RZtDZ612U8",
+          "end": 34,
+          "expanded_url": "https://x.com/acnekot/status/2123343196071838087/photo/1",
+          "media_key": "3_2123343148558741504",
+          "start": 11,
+          "url": "https://t.co/RZtDZ612U8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123343196071838087",
+    "in_reply_to_user_id": "1987885638038036480",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2123343148558741504"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123280239690432899",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mizorewww https://t.co/RZtDZ612U8"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1254,
+        "media_key": "3_2123343148558741504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXehV_oacAAMM_H.jpg",
+        "width": 1254
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123343148558741504"
+          ]
+        },
+        "author_id": "1552213521253150720",
+        "conversation_id": "2123280239690432899",
+        "created_at": "2026-11-19T09:10:42.000Z",
+        "display_text_range": [
+          10,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T10:10:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123343196071838087"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1987885638038036480",
+              "start": 0,
+              "username": "mizorewww"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RZtDZ612U8",
+              "end": 34,
+              "expanded_url": "https://x.com/acnekot/status/2123343196071838087/photo/1",
+              "media_key": "3_2123343148558741504",
+              "start": 11,
+              "url": "https://t.co/RZtDZ612U8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123343196071838087",
+        "in_reply_to_user_id": "1987885638038036480",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2123343148558741504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123280239690432899",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mizorewww https://t.co/RZtDZ612U8"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1987885638038036480",
+        "conversation_id": "2123280239690432899",
+        "created_at": "2026-11-19T05:00:32.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T06:00:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123280239690432899"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123280239690432899",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "你觉得 GPT 是防御性最高的 AI，这并不意味着 GPT 的防御性真的高于其他 AI。 \n\n 需要注意的是，使用“不能证明”“不等于”“不意味着”等措辞，并不代表模型在进行防御，也不能仅凭这些表达就认定模型具有防御性倾向。\n\n  即使 GPT 在回答中频繁强调“不能仅凭某一现象得出结论”，也不意味着它在刻意回避问题。相反，这可能只是为了避免过度推断。\n\n  当然，这并不是说你的感受不真实，也不代表 GPT 完全不存在防御性过高的情况。 \n\n 但必须强调，认为 GPT 防御性高，不等于 GPT 真的防御性高；而 GPT 否认自己防御性高，也不能证明 GPT 没有防御性。  \n\n因此，我们不能仅凭 GPT 不断否认自己具有防御性，就得出 GPT 防御性很高的结论。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 9682,
+          "like_count": 210,
+          "quote_count": 2,
+          "reply_count": 44,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "你觉得 GPT 是防御性最高的 AI，这并不意味着 GPT 的防御性真的高于其他 AI。 \n\n 需要注意的是，使用“不能证明”“不等于”“不意味着”等措辞，并不代表模型在进行防御，也不能仅凭这些表达就认定模型具有防御性倾向。\n\n  即使 GPT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T08:46:05.000Z",
+        "description": "non-reflection",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "catsuki.cc",
+                "end": 23,
+                "expanded_url": "http://catsuki.cc",
+                "start": 0,
+                "url": "https://t.co/HEkBb94kyF"
+              }
+            ]
+          }
+        },
+        "id": "1552213521253150720",
+        "is_identity_verified": true,
+        "location": "acnekot.64",
+        "most_recent_tweet_id": "2123343196071838087",
+        "name": "好奇猫a",
+        "pinned_tweet_id": "2001124764614803926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552213521253150720/1780231074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101168404732493824/JIak13Xx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2718,
+          "following_count": 807,
+          "like_count": 105553,
+          "listed_count": 9,
+          "media_count": 4343,
+          "tweet_count": 18291
+        },
+        "url": "https://t.co/HEkBb94kyF",
+        "username": "acnekot",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-10T14:12:38.000Z",
+        "description": "大一\n开发者 交易员 欢迎私聊 兴趣使然 关注你说明我喜欢你 推文以玩抽象为主\ntelegram: @aac6fef",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 58,
+                "start": 50,
+                "username": "aac6fef"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "about.mizore.blog",
+                "end": 23,
+                "expanded_url": "http://about.mizore.blog",
+                "start": 0,
+                "url": "https://t.co/f529fs5wkc"
+              }
+            ]
+          }
+        },
+        "id": "1987885638038036480",
+        "is_identity_verified": false,
+        "location": "Crazy Universe ",
+        "most_recent_tweet_id": "2123342167976673744",
+        "name": "雨夹雪❄️",
+        "pinned_tweet_id": "2107847858364023251",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987885638038036480/1791510452",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987888073292881921/_qmTL0fK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12366,
+          "following_count": 1468,
+          "like_count": 49714,
+          "listed_count": 52,
+          "media_count": 1665,
+          "tweet_count": 8036
+        },
+        "url": "https://t.co/f529fs5wkc",
+        "username": "mizorewww",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

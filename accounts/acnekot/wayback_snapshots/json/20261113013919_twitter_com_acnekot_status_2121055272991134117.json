@@ -1,0 +1,365 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552213521253150720",
+    "conversation_id": "2120860652013236640",
+    "created_at": "2026-11-13T01:39:19.000Z",
+    "display_text_range": [
+      29,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T02:39:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121055272991134117"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1163102112185749504",
+          "start": 0,
+          "username": "HotoCocoaOvO"
+        },
+        {
+          "end": 28,
+          "id": "1144143792",
+          "start": 14,
+          "username": "__Crazy_Kid__"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121055272991134117",
+    "in_reply_to_user_id": "1163102112185749504",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120872822662889579",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HotoCocoaOvO @__Crazy_Kid__ 他应该是指的账号的地区检测吧，和ip是不是原生有关系🤔"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2400,
+        "media_key": "3_2120872812609196032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW7alhFa0AA2JEq.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552213521253150720",
+        "conversation_id": "2120860652013236640",
+        "created_at": "2026-11-13T01:39:19.000Z",
+        "display_text_range": [
+          29,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T02:39:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121055272991134117"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1163102112185749504",
+              "start": 0,
+              "username": "HotoCocoaOvO"
+            },
+            {
+              "end": 28,
+              "id": "1144143792",
+              "start": 14,
+              "username": "__Crazy_Kid__"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121055272991134117",
+        "in_reply_to_user_id": "1163102112185749504",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120872822662889579",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HotoCocoaOvO @__Crazy_Kid__ 他应该是指的账号的地区检测吧，和ip是不是原生有关系🤔"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120872812609196032"
+          ]
+        },
+        "author_id": "1163102112185749504",
+        "conversation_id": "2120860652013236640",
+        "created_at": "2026-11-12T13:34:19.000Z",
+        "display_text_range": [
+          15,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T14:34:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120872822662889579"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1144143792",
+              "start": 0,
+              "username": "__Crazy_Kid__"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/U5qDAfHYpC",
+              "end": 78,
+              "expanded_url": "https://x.com/HotoCocoaOvO/status/2120872822662889579/photo/1",
+              "media_key": "3_2120872812609196032",
+              "start": 55,
+              "url": "https://t.co/U5qDAfHYpC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120872822662889579",
+        "in_reply_to_user_id": "1144143792",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120872812609196032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 124,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120860652013236640",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@__Crazy_Kid__ 我是一直不会有，因为内核级梯子，所以那些应用想检测到我是否使用VPN也检测不到 https://t.co/U5qDAfHYpC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T08:46:05.000Z",
+        "description": "non-reflection",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "catsuki.cc",
+                "end": 23,
+                "expanded_url": "http://catsuki.cc",
+                "start": 0,
+                "url": "https://t.co/HEkBb94kyF"
+              }
+            ]
+          }
+        },
+        "id": "1552213521253150720",
+        "is_identity_verified": true,
+        "location": "acnekot.64",
+        "most_recent_tweet_id": "2121055272991134117",
+        "name": "好奇猫a",
+        "pinned_tweet_id": "2001124764614803926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552213521253150720/1780231074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101168404732493824/JIak13Xx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2712,
+          "following_count": 809,
+          "like_count": 104169,
+          "listed_count": 9,
+          "media_count": 4316,
+          "tweet_count": 18146
+        },
+        "url": "https://t.co/HEkBb94kyF",
+        "username": "acnekot",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-08-18T14:55:39.000Z",
+        "description": "💻DevOps | 🌐深耕NE/Sec/HW | 🎶音游 | ❤️厨 #wataten/#gochiusa | 🚫键/R18\nZH/EN\n\n❤️小可爱 @KawaiiSmolChino @Hoshikan_Uru",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 43,
+                "start": 35,
+                "tag": "wataten"
+              },
+              {
+                "end": 53,
+                "start": 44,
+                "tag": "gochiusa"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 92,
+                "start": 76,
+                "username": "KawaiiSmolChino"
+              },
+              {
+                "end": 106,
+                "start": 93,
+                "username": "Hoshikan_Uru"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "250king.top",
+                "end": 23,
+                "expanded_url": "https://250king.top",
+                "start": 0,
+                "url": "https://t.co/0FJKBy1cH9"
+              }
+            ]
+          }
+        },
+        "id": "1163102112185749504",
+        "is_identity_verified": true,
+        "location": "BrightBunny ACG Studio",
+        "most_recent_tweet_id": "2121032053349351928",
+        "name": "耀",
+        "pinned_tweet_id": "2085413929287897422",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1163102112185749504/1766389968",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986041123786436608/keAX0hWX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 833,
+          "following_count": 319,
+          "like_count": 10228,
+          "listed_count": 4,
+          "media_count": 1460,
+          "tweet_count": 13466
+        },
+        "url": "https://t.co/0FJKBy1cH9",
+        "username": "HotoCocoaOvO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-02-03T04:12:28.000Z",
+        "description": "Vibe系全栈开发(我是被迫的！) / Rhythm Game Fever /バンドリ! / 全网首台maimai痛车车主(四轮)\n我用数据漫游上网，无墙不挂梯合法合规！\n日本語勉強しています。\nBuilding https://t.co/7U2e6cDeZj",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "maimai-net.cn",
+                "end": 130,
+                "expanded_url": "https://maimai-net.cn/",
+                "start": 107,
+                "url": "https://t.co/7U2e6cDeZj"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "crazykid.moe",
+                "end": 23,
+                "expanded_url": "https://crazykid.moe/",
+                "start": 0,
+                "url": "https://t.co/bAk8eapyNo"
+              }
+            ]
+          }
+        },
+        "id": "1144143792",
+        "is_identity_verified": true,
+        "location": "中国",
+        "most_recent_tweet_id": "2121047080865353993",
+        "name": "CrazyKid",
+        "pinned_tweet_id": "1709067298974371886",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1144143792/1791219129",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1871838337549606912/3vqW7t43_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6543,
+          "following_count": 1453,
+          "like_count": 19905,
+          "listed_count": 36,
+          "media_count": 11424,
+          "tweet_count": 52522
+        },
+        "url": "https://t.co/bAk8eapyNo",
+        "username": "__Crazy_Kid__",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

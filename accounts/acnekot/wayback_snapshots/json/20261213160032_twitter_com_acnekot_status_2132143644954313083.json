@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552213521253150720",
+    "conversation_id": "2132114061097865531",
+    "created_at": "2026-12-13T16:00:32.000Z",
+    "display_text_range": [
+      14,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T17:00:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132143644954313083"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1597855604923826178",
+          "start": 0,
+          "username": "async_ikaros"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132143644954313083",
+    "in_reply_to_user_id": "1597855604923826178",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132138941365318100",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@async_ikaros 我看到的说法是C判96+pass"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552213521253150720",
+        "conversation_id": "2132114061097865531",
+        "created_at": "2026-12-13T16:00:32.000Z",
+        "display_text_range": [
+          14,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T17:00:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132143644954313083"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1597855604923826178",
+              "start": 0,
+              "username": "async_ikaros"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132143644954313083",
+        "in_reply_to_user_id": "1597855604923826178",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132138941365318100",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@async_ikaros 我看到的说法是C判96+pass"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1597855604923826178",
+        "conversation_id": "2132114061097865531",
+        "created_at": "2026-12-13T15:41:51.000Z",
+        "display_text_range": [
+          9,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T16:41:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132138941365318100"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1552213521253150720",
+              "start": 0,
+              "username": "acnekot"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132138941365318100",
+        "in_reply_to_user_id": "1552213521253150720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132114061097865531",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@acnekot 不对啊，偶记得malody reg是95pass"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T08:46:05.000Z",
+        "description": "Straight into the lights…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "catsuki.cc",
+                "end": 23,
+                "expanded_url": "http://catsuki.cc",
+                "start": 0,
+                "url": "https://t.co/HEkBb94Sod"
+              }
+            ]
+          }
+        },
+        "id": "1552213521253150720",
+        "is_identity_verified": true,
+        "location": "acnekot.64",
+        "most_recent_tweet_id": "2132143644954313083",
+        "name": "好奇猫a",
+        "pinned_tweet_id": "2001124764614803926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552213521253150720/1780231074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101168404732493824/JIak13Xx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2704,
+          "following_count": 816,
+          "like_count": 108149,
+          "listed_count": 9,
+          "media_count": 4399,
+          "tweet_count": 18574
+        },
+        "url": "https://t.co/HEkBb94Sod",
+        "username": "acnekot",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-30T07:30:58.000Z",
+        "description": "This is Switch, nice 2 meet u~\n\nA real ongei lover\nMaybe a anime, touhou, kichiku bunka, vocaloid fan?\nDO NOT send me spams or ads.\ninner acc @user67789113",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 155,
+                "start": 142,
+                "username": "user67789113"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "twitter.com",
+                "end": 23,
+                "expanded_url": "https://www.twitter.com",
+                "start": 0,
+                "url": "https://t.co/cPXdOHJr1O"
+              }
+            ]
+          }
+        },
+        "id": "1597855604923826178",
+        "is_identity_verified": false,
+        "location": "Otto-Mother Linear Space",
+        "most_recent_tweet_id": "2132142940529299527",
+        "name": "カズキ・ザ・スイッチ",
+        "pinned_tweet_id": "2123133948981354722",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1597855604923826178/1795546451",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131260947172081664/ifCIgnkk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 330,
+          "following_count": 584,
+          "like_count": 5839,
+          "listed_count": 1,
+          "media_count": 922,
+          "tweet_count": 2493
+        },
+        "url": "https://t.co/cPXdOHJr1O",
+        "username": "async_ikaros",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

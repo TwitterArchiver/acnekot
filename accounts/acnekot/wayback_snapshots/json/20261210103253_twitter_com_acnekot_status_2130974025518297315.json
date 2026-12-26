@@ -1,0 +1,328 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552213521253150720",
+    "conversation_id": "2130959527558447202",
+    "created_at": "2026-12-10T10:32:53.000Z",
+    "display_text_range": [
+      19,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T11:32:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130974025518297315"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1366512947015520259",
+          "start": 0,
+          "username": "gsjzyyy"
+        },
+        {
+          "end": 18,
+          "id": "1247054463329656832",
+          "start": 9,
+          "username": "quasarne"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130974025518297315",
+    "in_reply_to_user_id": "1366512947015520259",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130972996127088930",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@gsjzyyy @quasarne 不是，我记得反重力的tos不能让智能体调用gemini的条约"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552213521253150720",
+        "conversation_id": "2130959527558447202",
+        "created_at": "2026-12-10T10:32:53.000Z",
+        "display_text_range": [
+          19,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T11:32:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130974025518297315"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1366512947015520259",
+              "start": 0,
+              "username": "gsjzyyy"
+            },
+            {
+              "end": 18,
+              "id": "1247054463329656832",
+              "start": 9,
+              "username": "quasarne"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130974025518297315",
+        "in_reply_to_user_id": "1366512947015520259",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130972996127088930",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gsjzyyy @quasarne 不是，我记得反重力的tos不能让智能体调用gemini的条约"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1366512947015520259",
+        "conversation_id": "2130959527558447202",
+        "created_at": "2026-12-10T10:28:48.000Z",
+        "display_text_range": [
+          19,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T11:28:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130972996127088930"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1552213521253150720",
+              "start": 0,
+              "username": "acnekot"
+            },
+            {
+              "end": 18,
+              "id": "1247054463329656832",
+              "start": 9,
+              "username": "quasarne"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130972996127088930",
+        "in_reply_to_user_id": "1552213521253150720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130970819451105338",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@acnekot @quasarne 其实有更简单的，“我想用xxx做个关于xxx的项目，我应该怎么给promot”"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T08:46:05.000Z",
+        "description": "Straight into the lights…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "catsuki.cc",
+                "end": 23,
+                "expanded_url": "http://catsuki.cc",
+                "start": 0,
+                "url": "https://t.co/HEkBb94Sod"
+              }
+            ]
+          }
+        },
+        "id": "1552213521253150720",
+        "is_identity_verified": true,
+        "location": "acnekot.64",
+        "most_recent_tweet_id": "2130974025518297315",
+        "name": "好奇猫a",
+        "pinned_tweet_id": "2001124764614803926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552213521253150720/1780231074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101168404732493824/JIak13Xx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2704,
+          "following_count": 814,
+          "like_count": 107930,
+          "listed_count": 8,
+          "media_count": 4391,
+          "tweet_count": 18543
+        },
+        "url": "https://t.co/HEkBb94Sod",
+        "username": "acnekot",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-03-01T22:17:43.000Z",
+        "description": "我们将吟唱着古老诗句，持续那场终将到来的游行。@dirty_luve",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 23,
+                "username": "dirty_luve"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "goresee.com/w/aCB6wp6TYaMy…",
+                "end": 23,
+                "expanded_url": "https://goresee.com/w/aCB6wp6TYaMyPNc1zG7MRN",
+                "start": 0,
+                "url": "https://t.co/w5WnMfQnea"
+              }
+            ]
+          }
+        },
+        "id": "1366512947015520259",
+        "is_identity_verified": false,
+        "location": "距离您的位置50米",
+        "most_recent_tweet_id": "2130972996127088930",
+        "name": "❄焚蒿🍺【胧月🌙雪华斩🧊】🤧",
+        "pinned_tweet_id": "1905459125469020289",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1366512947015520259/1728116815",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117524615283331073/kL-j4I40_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1864,
+          "following_count": 1624,
+          "like_count": 128763,
+          "listed_count": 8,
+          "media_count": 2277,
+          "tweet_count": 30233
+        },
+        "url": "https://t.co/w5WnMfQnea",
+        "username": "gsjzyyy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-04-06T07:01:04.000Z",
+        "description": "🏳️‍🌈extraSAD 双相倾向 想留德 观察人类中…｜Wikipedist 社会主义者 绝望商科牲｜Web?/科幻 Splatoon新手组队 舞萌拼机｜汉 (吴&普)/Eng/Deu｜QQ空间 🟡推找我要｜社民ちゃん: @bolckashley\nYAA @kyrinxo ⬇️提问箱开放中",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 124,
+                "start": 112,
+                "username": "bolckashley"
+              },
+              {
+                "end": 137,
+                "start": 129,
+                "username": "kyrinxo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/quasarne43490",
+                "end": 23,
+                "expanded_url": "https://ngl.link/quasarne43490",
+                "start": 0,
+                "url": "https://t.co/Jf5Sudys9q"
+              }
+            ]
+          }
+        },
+        "id": "1247054463329656832",
+        "is_identity_verified": false,
+        "location": "北京市西城区长安街174号",
+        "most_recent_tweet_id": "2130974004286771430",
+        "name": "неⒶστήρ 星ない",
+        "pinned_tweet_id": "2128153287698600164",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1247054463329656832/1793555816",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101611099238158336/H-lUo0Nz_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1847,
+          "following_count": 1137,
+          "like_count": 97509,
+          "listed_count": 7,
+          "media_count": 2264,
+          "tweet_count": 27240
+        },
+        "url": "https://t.co/Jf5Sudys9q",
+        "username": "quasarne",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

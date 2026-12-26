@@ -1,0 +1,643 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2122748599364997120"
+      ],
+      "media_source_tweet_id": [
+        "2122749427115008286"
+      ]
+    },
+    "author_id": "1552213521253150720",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1490376299675721729",
+          "name": "VRChat"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1490376299675721729",
+          "name": "VRChat"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491899469046054924",
+          "name": "Virtual reality games"
+        }
+      }
+    ],
+    "conversation_id": "2122849207061262611",
+    "created_at": "2026-11-18T00:27:46.000Z",
+    "display_text_range": [
+      0,
+      112
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T01:27:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122849207061262611"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 63,
+          "start": 55,
+          "tag": "Lapwing"
+        },
+        {
+          "end": 74,
+          "start": 67,
+          "tag": "VRChat"
+        },
+        {
+          "end": 88,
+          "start": 75,
+          "tag": "vrchatavatar"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1513001771651985409",
+          "start": 3,
+          "username": "Mogami_____"
+        },
+        {
+          "end": 33,
+          "id": "2018360866316689408",
+          "start": 25,
+          "username": "VRC_dog"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/vyKsw5IF1k",
+          "end": 112,
+          "expanded_url": "https://x.com/Mogami_____/status/2122749427115008286/video/1",
+          "media_key": "13_2122748599364997120",
+          "start": 89,
+          "url": "https://t.co/vyKsw5IF1k"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122849207061262611",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2122748599364997120"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 164
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122749427115008286",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Mogami_____: Model : @VRC_dog \nRecorded by Mogami\n\n#Lapwing(?) #VRChat #vrchatavatar https://t.co/vyKsw5IF1k"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 25100,
+        "height": 2160,
+        "media_key": "13_2122748599364997120",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122748599364997120/img/A9oBxFxUk8EHPIkh.jpg",
+        "public_metrics": {
+          "view_count": 13579
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122748599364997120/pl/CSfPuR_ehFX2ugXu.m3u8?v=cef"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122748599364997120/vid/avc1/1280x720/j1D__0z_HbwR_pxW.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122748599364997120/vid/avc1/640x360/IzW10TU4ugyvnblE.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122748599364997120/vid/avc1/1920x1080/Hc2U6e8PV_HW9y4h.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122748599364997120/vid/avc1/480x270/gp-W8o7ut93-mRlg.mp4"
+          },
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122748599364997120/vid/avc1/3840x2160/rKq575xwA65rGL8s.mp4"
+          }
+        ],
+        "width": 3840
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122748599364997120"
+          ],
+          "media_source_tweet_id": [
+            "2122749427115008286"
+          ]
+        },
+        "author_id": "1552213521253150720",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1490376299675721729",
+              "name": "VRChat"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1490376299675721729",
+              "name": "VRChat"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491899469046054924",
+              "name": "Virtual reality games"
+            }
+          }
+        ],
+        "conversation_id": "2122849207061262611",
+        "created_at": "2026-11-18T00:27:46.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T01:27:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122849207061262611"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 63,
+              "start": 55,
+              "tag": "Lapwing"
+            },
+            {
+              "end": 74,
+              "start": 67,
+              "tag": "VRChat"
+            },
+            {
+              "end": 88,
+              "start": 75,
+              "tag": "vrchatavatar"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1513001771651985409",
+              "start": 3,
+              "username": "Mogami_____"
+            },
+            {
+              "end": 33,
+              "id": "2018360866316689408",
+              "start": 25,
+              "username": "VRC_dog"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/vyKsw5IF1k",
+              "end": 112,
+              "expanded_url": "https://x.com/Mogami_____/status/2122749427115008286/video/1",
+              "media_key": "13_2122748599364997120",
+              "start": 89,
+              "url": "https://t.co/vyKsw5IF1k"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122849207061262611",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2122748599364997120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 164
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122749427115008286",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Mogami_____: Model : @VRC_dog \nRecorded by Mogami\n\n#Lapwing(?) #VRChat #vrchatavatar https://t.co/vyKsw5IF1k"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122748599364997120"
+          ]
+        },
+        "author_id": "1513001771651985409",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1490376299675721729",
+              "name": "VRChat"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1490376299675721729",
+              "name": "VRChat"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491899469046054924",
+              "name": "Virtual reality games"
+            }
+          }
+        ],
+        "conversation_id": "2122749427115008286",
+        "created_at": "2026-11-17T17:51:16.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T18:51:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122749427115008286"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 46,
+              "start": 38,
+              "tag": "Lapwing"
+            },
+            {
+              "end": 57,
+              "start": 50,
+              "tag": "VRChat"
+            },
+            {
+              "end": 71,
+              "start": 58,
+              "tag": "vrchatavatar"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2018360866316689408",
+              "start": 8,
+              "username": "VRC_dog"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/vyKsw5IF1k",
+              "end": 95,
+              "expanded_url": "https://x.com/Mogami_____/status/2122749427115008286/video/1",
+              "media_key": "13_2122748599364997120",
+              "start": 72,
+              "url": "https://t.co/vyKsw5IF1k"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122749427115008286",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2122748599364997120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 208,
+          "impression_count": 28004,
+          "like_count": 1064,
+          "quote_count": 8,
+          "reply_count": 7,
+          "retweet_count": 164
+        },
+        "reply_settings": "everyone",
+        "text": "Model : @VRC_dog \nRecorded by Mogami\n\n#Lapwing(?) #VRChat #vrchatavatar https://t.co/vyKsw5IF1k"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T08:46:05.000Z",
+        "description": "non-reflection",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "catsuki.cc",
+                "end": 23,
+                "expanded_url": "http://catsuki.cc",
+                "start": 0,
+                "url": "https://t.co/HEkBb94kyF"
+              }
+            ]
+          }
+        },
+        "id": "1552213521253150720",
+        "is_identity_verified": true,
+        "location": "acnekot.64",
+        "most_recent_tweet_id": "2122849207061262611",
+        "name": "好奇猫a",
+        "pinned_tweet_id": "2001124764614803926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552213521253150720/1780231074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101168404732493824/JIak13Xx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2723,
+          "following_count": 809,
+          "like_count": 105360,
+          "listed_count": 9,
+          "media_count": 4333,
+          "tweet_count": 18264
+        },
+        "url": "https://t.co/HEkBb94kyF",
+        "username": "acnekot",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-10T03:51:56.000Z",
+        "description": "観測者ヰ組です。VRCで活動しております。 / Header:@jenny0i0i0",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 42,
+                "start": 31,
+                "username": "jenny0i0i0"
+              }
+            ]
+          }
+        },
+        "id": "1513001771651985409",
+        "is_identity_verified": false,
+        "location": "ヰ世界城925号室",
+        "most_recent_tweet_id": "2122758162210271740",
+        "name": "モガミ",
+        "pinned_tweet_id": "2067288003404591362",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1513001771651985409/1781280975",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115990528470982656/jpYrAFU7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 706,
+          "following_count": 180,
+          "like_count": 19642,
+          "listed_count": 5,
+          "media_count": 797,
+          "tweet_count": 5277
+        },
+        "url": "",
+        "username": "Mogami_____",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-02T16:28:31.000Z",
+        "description": "Kor, Eng (Jp little) / Lapwing, Marycia lover",
+        "id": "2018360866316689408",
+        "is_identity_verified": false,
+        "location": "25.12.11 start playing VRC",
+        "most_recent_tweet_id": "2122758023345287400",
+        "name": "Agadog",
+        "pinned_tweet_id": "2115980275876540696",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018360866316689408/1793069496",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114913032342315008/C5jw8wFH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 166,
+          "following_count": 107,
+          "like_count": 2836,
+          "listed_count": 1,
+          "media_count": 644,
+          "tweet_count": 1188
+        },
+        "url": "",
+        "username": "VRC_dog",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
